@@ -1,4 +1,21 @@
 (() => {
+  const prefersReducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const matrixToggle = document.querySelector('[data-matrix-toggle]');
+  let matrixEnabled = !prefersReducedMotion;
+  try { matrixEnabled = !prefersReducedMotion && localStorage.getItem('rumais-matrix') !== 'off'; } catch (_) { /* Storage may be unavailable. */ }
+  const setMatrixEnabled = enabled => {
+    matrixEnabled = enabled && !prefersReducedMotion;
+    document.body.classList.toggle('matrix-paused', !matrixEnabled);
+    if (matrixToggle) {
+      matrixToggle.textContent = matrixEnabled ? '[ matrix: on ]' : '[ matrix: off ]';
+      matrixToggle.setAttribute('aria-pressed', String(matrixEnabled));
+      matrixToggle.setAttribute('aria-label', matrixEnabled ? 'Pause matrix animation' : 'Play matrix animation');
+    }
+    try { localStorage.setItem('rumais-matrix', matrixEnabled ? 'on' : 'off'); } catch (_) { /* Keep the page usable without storage. */ }
+    return matrixEnabled;
+  };
+  setMatrixEnabled(matrixEnabled);
+  matrixToggle?.addEventListener('click', () => setMatrixEnabled(!matrixEnabled));
   const monitorClock = document.querySelector('#monitor-session-time');
   if (monitorClock) {
     const started = Date.now();
@@ -76,7 +93,7 @@
     ['OSINT Collection & Reporting','osint-research'],
     ['Log4j Research & PoC','log4j-research']
   ];
-  const commands = ['help','whoami','status','ls','pwd','projects','project','skills','about','experience','writeups','certifications','contact','home','open','cd','clear'];
+  const commands = ['help','whoami','status','ls','pwd','projects','project','skills','matrix','about','experience','writeups','certifications','contact','home','open','cd','clear'];
   document.querySelectorAll('[data-terminal-form]').forEach(form => {
     const input = form.querySelector('input');
     const output = form.parentElement.querySelector('.terminal-output');
@@ -110,12 +127,16 @@
       line('visitor@rumais:~$ ' + value, 'terminal-output__command');
       const [command, ...args] = value.split(' ');
       const destination = args.join(' ').replace(/^\//, '').replace(/\/$/, '');
-      if (command === 'help') line('help · whoami · status · ls · pwd · skills · projects · project [1-12] · open [page] · cd [page] · clear\n↑↓ history · Tab completion · Ctrl+K global terminal');
+      if (command === 'help') line('help · whoami · status · ls · pwd · skills · projects · project [1-12] · matrix [on|off] · open [page] · cd [page] · clear\n↑↓ history · Tab completion · Ctrl+K global terminal');
       else if (command === 'whoami') { line('Rumais — Cyber Threat Detection Engineer\nDetection engineering / purple-team validation / SOC response'); link('Read profile',routes.about); }
       else if (command === 'status') line('RUMAIS/OS ONLINE\nPortfolio interface active. Activity graphics are decorative; commands explore this site.');
       else if (command === 'ls') line('about/  experience/  writeups/  projects/  certifications/  contact/');
       else if (command === 'pwd') line('/home/rumais/portfolio');
       else if (command === 'skills') { line('Sigma · YARA · Wazuh · CrowdStrike · SentinelOne\nAtomic Red Team · VECTR · MITRE ATT&CK · Ghidra'); link('View credentials',routes.certifications); }
+      else if (command === 'matrix') {
+        if (args[0] && !['on','off'].includes(args[0])) line('Usage: matrix on | matrix off');
+        else line(`Matrix background ${setMatrixEnabled(args[0] === 'on' ? true : args[0] === 'off' ? false : !matrixEnabled) ? 'on' : 'off'}.`);
+      }
       else if (command === 'projects') { projects.forEach((item,index) => line(`${String(index + 1).padStart(2,'0')} / ${item[0]}`)); link('Open all projects',routes.projects); }
       else if (command === 'project') {
         const index = Number(args[0]) - 1;
@@ -145,13 +166,14 @@
       }
     });
   });
-  const matrix = document.querySelector('[data-matrix-rain]');
-  if (matrix && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('[data-matrix-rain]').forEach(matrix => {
+    if (prefersReducedMotion) return;
+    const columns = matrix.classList.contains('matrix-rain--site') ? 12 : 16;
     const glyphs = '01アイウエオカキクケコサシスセソタチツテト';
-    for (let column = 0; column < 16; column += 1) {
+    for (let column = 0; column < columns; column += 1) {
       const stream = document.createElement('span');
       stream.className = 'matrix-rain__stream';
-      stream.style.left = `${(column + 0.4) * 100 / 16}%`;
+      stream.style.left = `${(column + 0.4) * 100 / columns}%`;
       stream.style.animationDelay = `${-((column * 2.7) % 18)}s`;
       stream.style.animationDuration = `${16 + (column % 5) * 3}s`;
       let seed = column * 31 + 17;
@@ -161,5 +183,5 @@
       }).join('\n');
       matrix.append(stream);
     }
-  }
+  });
 })();

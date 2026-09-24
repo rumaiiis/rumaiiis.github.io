@@ -244,3 +244,15 @@ body::after,.ember-hero__inner::after{display:none!important}
 .terminal-quick button:hover,.terminal-quick button:focus-visible{border-color:#00dc59;color:#eaffef;background:#0d3b1d;outline:none}
 @media(max-width:600px){.matrix-rain{opacity:.18}.matrix-rain__stream:nth-child(2n){display:none}.terminal-quick{padding:0 10px 10px}}
 @media(prefers-reduced-motion:reduce){.matrix-rain{display:none}}
+
+/* One faint, fixed matrix layer keeps the inner pages in the same visual system. */
+.matrix-rain--site{position:fixed;inset:0;z-index:2;opacity:.25;mask-image:none}
+.matrix-rain--site .matrix-rain__stream{color:#44ed81}
+.inner-page .ember-shell{position:relative;z-index:1}
+.inner-page .page-hero{background:linear-gradient(115deg,#071e10eb,#031008e8 60%,#020805ed)!important}
+.home-page .matrix-rain--site{display:none}
+.matrix-paused .matrix-rain{display:none}
+.matrix-toggle{border:1px solid #26703c;background:#07190d;color:#87d99b;padding:6px 9px;font:10px var(--mono);white-space:nowrap;cursor:pointer}
+.matrix-toggle:hover,.matrix-toggle:focus-visible{border-color:#00ff66;color:#eaffef;outline:none}
+@media(max-width:600px){.matrix-rain--site{opacity:.2}.matrix-rain--site .matrix-rain__stream:nth-child(2n){display:none}.ember-footer nav{align-items:center;gap:12px}}
+@media(prefers-reduced-motion:reduce){.matrix-toggle{display:none}}
