@@ -13,7 +13,7 @@ permalink: /contact/
 <section class="contact-grid">
   <article class="panel">
     <h2>Links</h2>
-    <ul>
+    <ul class="contact-links">
       <li>GitHub: <a href="https://github.com/rumaiiis" target="_blank" rel="noopener noreferrer">github.com/rumaiiis</a></li>
       <li>LinkedIn: <a href="https://www.linkedin.com/in/rumais-pp/" target="_blank" rel="noopener noreferrer">linkedin.com/in/rumais-pp</a></li>
       <li>Website: <a href="https://rumaiiis.github.io" target="_blank" rel="noopener noreferrer">rumaiiis.github.io</a></li>
@@ -34,6 +34,7 @@ permalink: /contact/
 
   <article class="panel form-shell">
     <h2>Send a Message</h2>
+    <p class="section-intro">Share the role, challenge, or collaboration you have in mind.</p>
     <form class="terminal-form" action="https://formsubmit.co/rumaisbinmajeed@gmail.com" method="POST">
       <input type="hidden" name="_subject" value="Portfolio contact submission">
       <input type="hidden" name="_next" value="https://rumaiiis.github.io/contact/">

@@ -1,9 +1,9 @@
 
 #google_analytics: UA-NNNNNNNN-N
 
-title: 'rumaiiis.github.io'
-description: "PlayGround"
-baseurl: "/"
+title: 'Rumais'
+description: "Cyber threat detection engineering, purple-team validation, and security research."
+baseurl: ""
 url: "https://rumaiiis.github.io"
 
 header_pages:

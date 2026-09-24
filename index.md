@@ -1,173 +1,43 @@
 ---
 layout: home
-title: / 
+title: Rumais — Cyber Threat Detection Engineer
+nav_title: Home
+description: Detection engineering, purple-team validation, and security research by Rumais.
 ---
-<section class="hero-panel">
-  <p class="eyebrow">root@rumais:~# whoami</p>
-  <h1 class="hero-title"><span id="typing-effect"></span></h1>
-  <p class="hero-summary">Cyber Threat Detection Engineer with experience in SOC operations, SIEM deployment, threat simulation, and detection engineering.</p>
-
-  <div class="status-grid">
-    <div class="status-card">
-      <span class="status-label">Current Focus</span>
-      <strong>Detection Engineering | Purple Team Operations</strong>
+<section class="ember-hero" aria-labelledby="hero-title">
+  <div class="ember-hero__media" aria-hidden="true"><div class="ember-hero__scrim"></div><div class="ember-hero__rules"><span></span><span></span><span></span></div></div>
+  <div class="ember-hero__inner">
+    <div class="hero-terminal-bar"><span><i></i><i></i><i></i> root@rumais:~/portfolio</span><span>DEFENSIVE SYSTEM // ONLINE</span></div>
+    <div class="ember-hero__lead">
+      <p class="ember-note"><span class="pulse-dot"></span><span>root@rumais:~$ whoami<br>defensive operator online</span></p>
+      <h1 id="hero-title">Security<br>Built for<br><em>Real Threats</em></h1>
+      <p class="ember-sub">I turn attacker behavior and security telemetry into practical detection coverage, clearer investigations, and stronger defensive decisions.</p>
+      <div class="ember-actions"><a class="ember-btn ember-btn--flame" href="{{ '/projects/' | relative_url }}">[ open projects ] <span>→</span></a><a class="text-link" href="{{ '/experience/' | relative_url }}">cat experience.log ↗</a></div>
+      <div class="ember-proof"><span class="status-led" aria-hidden="true"></span><div><strong>Detection · Validation · Response</strong><span>Defensive security in practice</span></div></div>
+      <div class="ember-stats"><article><span class="stat-mark">✦</span><strong>06</strong><span>Verified credentials</span></article><article><span class="stat-mark">✦</span><strong>12</strong><span>Selected work entries</span></article></div>
     </div>
-    <div class="status-card">
-      <span class="status-label">Core Stack</span>
-      <strong>Wazuh SIEM, CrowdStrike and SentinelOne EDR/XDR, Atomic Red Team, VECTR, Sigma, YARA, MISP, Azure Defender</strong>
-    </div>
+    <aside class="process-monitor" aria-label="Simulated portfolio system monitor">
+      <div class="monitor-title"><span>RUMAIS<span class="monitor-title-dim"> / htop</span></span><span class="monitor-live"><i aria-hidden="true"></i> UI SIMULATION</span></div>
+      <div class="monitor-session"><span>HOST <strong>portfolio.local</strong></span><span>SESSION <strong id="monitor-session-time">00:00:00</strong></span></div>
+      <div class="monitor-meters" aria-label="Simulated visual activity">
+        <div class="monitor-meter"><span>CPU</span><div class="monitor-track"><i data-meter="cpu" style="width:42%"></i></div><output data-value="cpu">42%</output></div>
+        <div class="monitor-meter"><span>MEM</span><div class="monitor-track"><i data-meter="mem" style="width:61%"></i></div><output data-value="mem">61%</output></div>
+        <div class="monitor-meter"><span>NET</span><div class="monitor-track"><i data-meter="net" style="width:26%"></i></div><output data-value="net">26%</output></div>
+      </div>
+      <div class="monitor-counts"><span>WORK <strong>12</strong></span><span>CREDENTIALS <strong>06</strong></span><span>MODE <strong>DEFENSE</strong></span></div>
+      <div class="monitor-table-wrap"><table class="monitor-table"><thead><tr><th>PID</th><th>MODULE / COMMAND</th><th>STATE</th></tr></thead><tbody>
+        <tr><td>101</td><td><a href="{{ '/projects/' | relative_url }}#detection-rules">sigma.detection</a></td><td>READY</td></tr>
+        <tr><td>102</td><td><a href="{{ '/projects/' | relative_url }}#purple-team">purple.validate</a></td><td>READY</td></tr>
+        <tr><td>103</td><td><a href="{{ '/projects/' | relative_url }}#siem-integration">siem.integrate</a></td><td>READY</td></tr>
+        <tr><td>104</td><td><a href="{{ '/projects/' | relative_url }}#csrf-generator">csrf.generate</a></td><td>READY</td></tr>
+      </tbody></table></div>
+      <div class="monitor-footer"><a href="{{ '/about/' | relative_url }}">[ help ]</a><a href="{{ '/projects/' | relative_url }}">[ projects ]</a><a href="{{ '/contact/' | relative_url }}">[ contact ]</a></div>
+    </aside>
+    <div class="hero-console"><div class="hero-console__head"><span>$ ./explore_portfolio.sh</span><span>↑↓ HISTORY · TAB COMPLETE · CTRL K CONSOLE</span></div><div class="terminal-output" role="log" aria-live="polite"><p class="terminal-boot">[boot] RUMAIS/OS portfolio interface</p><p class="terminal-boot">[load] 12 work entries · 06 credentials</p><p class="terminal-boot">[ready] Type <strong>help</strong> to list commands.</p></div><form class="terminal-input" data-terminal-form><label for="hero-command">visitor@rumais:~$</label><input id="hero-command" name="command" type="text" autocomplete="off" spellcheck="false" placeholder="type help to explore"><button type="submit" aria-label="Run command">↵</button></form></div>
+    <div class="ember-foot"><span class="footer-command">[ system ready ]</span><div><span>LOADED MODULES</span><ul><li>Sigma</li><li>YARA</li><li>Wazuh</li><li>Atomic Red Team</li><li>VECTR</li></ul></div></div>
   </div>
 </section>
 
-<section class="content-grid">
-  <article class="panel">
-    <h2>Profile</h2>
-    <p>I work across detection engineering, SOC monitoring, and threat simulation. My work focuses on testing defensive visibility, improving detection quality, and helping response teams act faster with better telemetry.</p>
-  </article>
+<section class="ember-work" aria-labelledby="work-title"><header><p>Selected work / 01</p><h2 id="work-title">From telemetry to <em>defense.</em></h2><a href="{{ '/projects/' | relative_url }}">All projects ↗</a></header><div class="work-grid"><a href="{{ '/projects/' | relative_url }}#detection-rules"><span>01 · DETECTION</span><h3>Detection Rule Development</h3><p>Sigma and YARA logic shaped around attacker behavior and usable telemetry.</p><b>Explore case study →</b></a><a href="{{ '/projects/' | relative_url }}#purple-team"><span>02 · VALIDATION</span><h3>Purple Team Operations</h3><p>ATT&amp;CK-mapped simulation to measure and improve defensive coverage.</p><b>Explore case study →</b></a><a href="{{ '/projects/' | relative_url }}#siem-integration"><span>03 · OPERATIONS</span><h3>SIEM &amp; XDR Integration</h3><p>Bring security signals into monitoring workflows analysts can act on.</p><b>Explore case study →</b></a></div></section>
 
-  <article class="panel">
-    <h2>What I Work On</h2>
-    <ul>
-      <li>Improve detection coverage by finding visibility gaps and tuning rules.</li>
-      <li>Map attacker behavior to MITRE ATT&amp;CK and validate controls through simulation.</li>
-      <li>Support SOC teams with practical analysis, reporting, and response improvements.</li>
-    </ul>
-  </article>
-</section>
-
-<section class="content-grid">
-  <article class="panel">
-    <h2>Focus Areas</h2>
-    <div class="tag-list">
-      <span class="tag">SOC Monitoring</span>
-      <span class="tag">SIEM Implementation</span>
-      <span class="tag">Purple Teaming</span>
-      <span class="tag">Detection Engineering</span>
-      <span class="tag">MITRE ATT&amp;CK</span>
-      <span class="tag">Ransomware Simulation</span>
-      <span class="tag">Phishing Analysis</span>
-      <span class="tag">Malware Sandboxing</span>
-    </div>
-  </article>
-
-  <article class="panel">
-    <h2>Tools</h2>
-    <div class="tag-list">
-      <span class="tag">Python</span>
-      <span class="tag">Bash</span>
-      <span class="tag">Wazuh</span>
-      <span class="tag">CrowdStrike</span>
-      <span class="tag">SentinelOne</span>
-      <span class="tag">Atomic Red Team</span>
-      <span class="tag">VECTR</span>
-      <span class="tag">Sigma</span>
-      <span class="tag">YARA</span>
-      <span class="tag">Ghidra</span>
-      <span class="tag">Burp Suite</span>
-      <span class="tag">Wireshark</span>
-      <span class="tag">MISP</span>
-      <span class="tag">Kali</span>
-      <span class="tag">Ubuntu</span>
-      <span class="tag">Windows</span>
-      <span class="tag">CentOS</span>
-      <span class="tag">Fedora</span>
-    </div>
-  </article>
-</section>
-
-<section class="panel terminal-panel">
-  <h2>Access Paths</h2>
-  <div class="access-links">
-    <a href="/about/">profile</a>
-    <a href="/experience/">experience</a>
-    <a href="/certifications/">certifications</a>
-    <a href="/contact/">contact</a>
-  </div>
-</section>
-
-<section class="content-grid">
-  <article class="panel profile-panel profile-panel-featured">
-    <h2>Public Presence</h2>
-    <div class="profile-console">
-      <div class="profile-line">
-        <span class="profile-key">website</span>
-        <a href="https://rumaiiis.github.io" target="_blank" rel="noopener noreferrer">rumaiiis.github.io</a>
-      </div>
-      <div class="profile-line">
-        <span class="profile-key">github</span>
-        <a href="https://github.com/rumaiiis" target="_blank" rel="noopener noreferrer">github.com/rumaiiis</a>
-      </div>
-      <div class="profile-line">
-        <span class="profile-key">linkedin</span>
-        <a href="https://www.linkedin.com/in/rumais-pp/" target="_blank" rel="noopener noreferrer">linkedin.com/in/rumais-pp</a>
-      </div>
-      <div class="profile-line">
-        <span class="profile-key">tryhackme</span>
-        <a href="https://tryhackme.com/p/rumais" target="_blank" rel="noopener noreferrer">tryhackme.com/p/rumais</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="panel profile-panel">
-    <h2>Profile View</h2>
-    <p>Detection engineering, purple-team validation, malware analysis, and security tooling integration with a focus on practical defensive improvement.</p>
-    <div class="tag-list">
-      <span class="tag">Detection Rules</span>
-      <span class="tag">Threat Simulation</span>
-      <span class="tag">EDR/XDR</span>
-      <span class="tag">SOC Workflows</span>
-      <span class="tag">ATT&amp;CK Mapping</span>
-      <span class="tag">Telemetry Analysis</span>
-    </div>
-  </article>
-</section>
-
-<section class="panel">
-  <h2>Verified Credentials</h2>
-  <div class="credential-strip">
-    <a class="credential-mini credential-mini-featured credential-link" href="https://www.credly.com/badges/5a86a15e-c149-4314-ba23-e40ad9f26d44/linked_in?t=sr5uko" target="_blank" rel="noopener noreferrer">
-      <img src="/assets/images/gcfa.png" alt="GCFA badge" class="credential-badge-image">
-      <strong>GCFA</strong>
-      <span>GIAC Certified Forensic Analyst</span>
-    </a>
-    <div class="credential-mini">
-      <img src="/assets/images/providers/ec-council.png" alt="EC-Council logo" class="provider-logo-image">
-      <strong>CPENTv1</strong>
-      <span>EC-Council</span>
-    </div>
-    <div class="credential-mini">
-      <img src="/assets/images/providers/ec-council.png" alt="EC-Council logo" class="provider-logo-image">
-      <strong>CEH v11</strong>
-      <span>EC-Council</span>
-    </div>
-    <div class="credential-mini">
-      <img src="/assets/images/providers/microsoft.ico" alt="Microsoft logo" class="provider-logo-image">
-      <strong>SC-900</strong>
-      <span>Microsoft</span>
-    </div>
-    <div class="credential-mini">
-      <img src="/assets/images/providers/microsoft.ico" alt="Microsoft logo" class="provider-logo-image">
-      <strong>AZ-900</strong>
-      <span>Microsoft</span>
-    </div>
-    <div class="credential-mini">
-      <img src="/assets/images/providers/fortinet.ico" alt="Fortinet logo" class="provider-logo-image">
-      <strong>NSE 1</strong>
-      <span>Fortinet</span>
-    </div>
-  </div>
-</section>
-
-<section class="panel">
-  <h2>TryHackMe</h2>
-  <section class="badge-panel">
-    <div class="thm-badge-viewport">
-      <iframe
-        class="thm-badge-frame"
-        src="https://tryhackme.com/api/v2/badges/public-profile?userPublicId=270763"
-        title="TryHackMe public profile badge"
-        loading="lazy"
-        referrerpolicy="no-referrer"></iframe>
-    </div>
-  </section>
-</section>
+<section class="ember-cta"><p>Available for meaningful security work</p><h2>Have a defense challenge?<br><em>Let's investigate.</em></h2><a class="ember-btn ember-btn--light" href="{{ '/contact/' | relative_url }}">Start a conversation →</a></section>

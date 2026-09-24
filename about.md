@@ -16,7 +16,7 @@ permalink: /about/
     <div class="profile-console">
       <div class="profile-line">
         <span class="profile-key">name</span>
-        <strong>Rumais PP</strong>
+        <strong>Rumais</strong>
       </div>
       <div class="profile-line">
         <span class="profile-key">role</span>

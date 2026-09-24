@@ -2,17 +2,23 @@
 <html lang="{{ page.lang | default: site.lang | default: "en" }}">
   {%- include head.html -%}
 
-  <body>
-    <div class="site-shell"></div>
-    <div class="container">
+  <body class="{% if page.url == '/' %}home-page{% else %}inner-page{% endif %}">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="ember-shell">
       {%- include header.html -%}
 
-      <main>
+      <main id="main-content" tabindex="-1">
         {{ content }}
       </main>
 
       {%- include footer.html -%}
-      <script src="{{ '/assets/typing-effect.js' | relative_url }}"></script>
+      <dialog class="terminal-dialog" id="terminal-dialog" aria-labelledby="terminal-dialog-title">
+        <div class="terminal-dialog__bar"><span id="terminal-dialog-title">rumais@portfolio:~/console</span><button type="button" data-terminal-close aria-label="Close command terminal">ESC ×</button></div>
+        <div class="terminal-dialog__intro"><span>RUMAIS/OS v2.0</span><p>Type <strong>help</strong> to explore the portfolio. Commands only navigate this site.</p></div>
+        <div class="terminal-output" role="log" aria-live="polite"></div>
+        <form class="terminal-input" data-terminal-form><label for="global-command">visitor@rumais:~$</label><input id="global-command" name="command" type="text" autocomplete="off" spellcheck="false" placeholder="help, projects, open about…"><button type="submit" aria-label="Run command">↵</button></form>
+      </dialog>
+      <script src="{{ '/assets/hacker-terminal.js' | relative_url }}" defer></script>
     </div>
   </body>
 </html>
