@@ -112,7 +112,7 @@
       const destination = args.join(' ').replace(/^\//, '').replace(/\/$/, '');
       if (command === 'help') line('help · whoami · status · ls · pwd · skills · projects · project [1-12] · open [page] · cd [page] · clear\n↑↓ history · Tab completion · Ctrl+K global terminal');
       else if (command === 'whoami') { line('Rumais — Cyber Threat Detection Engineer\nDetection engineering / purple-team validation / SOC response'); link('Read profile',routes.about); }
-      else if (command === 'status') line('RUMAIS/OS ONLINE\nPortfolio interface active. Defensive graphics are simulations.');
+      else if (command === 'status') line('RUMAIS/OS ONLINE\nPortfolio interface active. Activity graphics are decorative; commands explore this site.');
       else if (command === 'ls') line('about/  experience/  writeups/  projects/  certifications/  contact/');
       else if (command === 'pwd') line('/home/rumais/portfolio');
       else if (command === 'skills') { line('Sigma · YARA · Wazuh · CrowdStrike · SentinelOne\nAtomic Red Team · VECTR · MITRE ATT&CK · Ghidra'); link('View credentials',routes.certifications); }
@@ -130,6 +130,9 @@
       else line('Command not found. Type help.');
     };
     form.addEventListener('submit', event => { event.preventDefault(); run(input.value); });
+    form.parentElement.querySelectorAll('[data-terminal-command]').forEach(button => {
+      button.addEventListener('click', () => run(button.dataset.terminalCommand));
+    });
     input.addEventListener('keydown', event => {
       if (event.key === 'ArrowUp' || event.key === 'ArrowDown') {
         event.preventDefault();
@@ -142,4 +145,21 @@
       }
     });
   });
+  const matrix = document.querySelector('[data-matrix-rain]');
+  if (matrix && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const glyphs = '01アイウエオカキクケコサシスセソタチツテト';
+    for (let column = 0; column < 16; column += 1) {
+      const stream = document.createElement('span');
+      stream.className = 'matrix-rain__stream';
+      stream.style.left = `${(column + 0.4) * 100 / 16}%`;
+      stream.style.animationDelay = `${-((column * 2.7) % 18)}s`;
+      stream.style.animationDuration = `${16 + (column % 5) * 3}s`;
+      let seed = column * 31 + 17;
+      stream.textContent = Array.from({length: 24}, () => {
+        seed = (seed * 37 + 19) % 997;
+        return glyphs[seed % glyphs.length];
+      }).join('\n');
+      matrix.append(stream);
+    }
+  }
 })();

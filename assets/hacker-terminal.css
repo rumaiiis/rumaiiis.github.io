@@ -234,3 +234,13 @@ body::after,.ember-hero__inner::after{display:none!important}
 .terminal-form input[type=submit]{margin-top:8px;background:#067b33!important;color:#effff3!important;cursor:pointer}
 @media(max-width:860px){.archive-shell,.contact-grid{grid-template-columns:1fr}.writeup-list{grid-template-columns:1fr}}
 @media(max-width:600px){.inner-page main{width:calc(100% - 24px);margin:18px auto 65px}.inner-page .page-content{gap:16px}.inner-page .page-hero{padding:31px 20px!important}.inner-page .page-hero::before{right:15px;top:13px;font-size:7px}.inner-page .page-hero h1{font-size:clamp(2rem,9vw,3.5rem)!important}.inner-page .panel:not(.page-hero){padding:19px}.collection-grid,.credential-grid{grid-template-columns:1fr}.collection-card{min-height:145px}.featured-heading{align-items:start;flex-direction:column;gap:10px}.timeline{padding-left:13px}.timeline-card::after{left:-13px}.writeups-jump a{flex:1;justify-content:center;font-size:9px;min-width:120px}}
+
+/* Quiet cmatrix-inspired backdrop and discoverable command shortcuts. */
+.matrix-rain{position:absolute;inset:0;overflow:hidden;pointer-events:none;opacity:.32;mask-image:linear-gradient(90deg,transparent 3%,#000 48%)}
+.matrix-rain__stream{position:absolute;top:-32em;white-space:pre;color:#10b64d;text-shadow:0 0 8px #00ff6673;font:12px/1.25 var(--mono);writing-mode:horizontal-tb;animation:matrix-fall 20s linear infinite}
+@keyframes matrix-fall{from{transform:translateY(-10%)}to{transform:translateY(calc(100svh + 34em))}}
+.terminal-quick{display:flex;align-items:center;flex-wrap:wrap;gap:7px;padding:0 15px 12px;color:#5d9a6d;font:10px var(--mono)}
+.terminal-quick button{border:1px solid #225c35;background:#082112;color:#9ce8ad;padding:5px 9px;font:inherit;cursor:pointer}
+.terminal-quick button:hover,.terminal-quick button:focus-visible{border-color:#00dc59;color:#eaffef;background:#0d3b1d;outline:none}
+@media(max-width:600px){.matrix-rain{opacity:.18}.matrix-rain__stream:nth-child(2n){display:none}.terminal-quick{padding:0 10px 10px}}
+@media(prefers-reduced-motion:reduce){.matrix-rain{display:none}}

@@ -5,7 +5,7 @@ nav_title: Home
 description: Detection engineering, purple-team validation, and security research by Rumais.
 ---
 <section class="ember-hero" aria-labelledby="hero-title">
-  <div class="ember-hero__media" aria-hidden="true"><div class="ember-hero__scrim"></div><div class="ember-hero__rules"><span></span><span></span><span></span></div></div>
+  <div class="ember-hero__media" aria-hidden="true"><div class="matrix-rain" data-matrix-rain></div><div class="ember-hero__scrim"></div><div class="ember-hero__rules"><span></span><span></span><span></span></div></div>
   <div class="ember-hero__inner">
     <div class="hero-terminal-bar"><span><i></i><i></i><i></i> root@rumais:~/portfolio</span><span>DEFENSIVE SYSTEM // ONLINE</span></div>
     <div class="ember-hero__lead">
@@ -16,10 +16,10 @@ description: Detection engineering, purple-team validation, and security researc
       <div class="ember-proof"><span class="status-led" aria-hidden="true"></span><div><strong>Detection · Validation · Response</strong><span>Defensive security in practice</span></div></div>
       <div class="ember-stats"><article><span class="stat-mark">✦</span><strong>06</strong><span>Verified credentials</span></article><article><span class="stat-mark">✦</span><strong>12</strong><span>Selected work entries</span></article></div>
     </div>
-    <aside class="process-monitor" aria-label="Simulated portfolio system monitor">
-      <div class="monitor-title"><span>RUMAIS<span class="monitor-title-dim"> / htop</span></span><span class="monitor-live"><i aria-hidden="true"></i> UI SIMULATION</span></div>
+    <aside class="process-monitor" aria-label="Portfolio activity display">
+      <div class="monitor-title"><span>RUMAIS<span class="monitor-title-dim"> / htop</span></span><span class="monitor-live"><i aria-hidden="true"></i> DISPLAY MODE</span></div>
       <div class="monitor-session"><span>HOST <strong>portfolio.local</strong></span><span>SESSION <strong id="monitor-session-time">00:00:00</strong></span></div>
-      <div class="monitor-meters" aria-label="Simulated visual activity">
+      <div class="monitor-meters" aria-label="Animated visual activity">
         <div class="monitor-meter"><span>CPU</span><div class="monitor-track"><i data-meter="cpu" style="width:42%"></i></div><output data-value="cpu">42%</output></div>
         <div class="monitor-meter"><span>MEM</span><div class="monitor-track"><i data-meter="mem" style="width:61%"></i></div><output data-value="mem">61%</output></div>
         <div class="monitor-meter"><span>NET</span><div class="monitor-track"><i data-meter="net" style="width:26%"></i></div><output data-value="net">26%</output></div>
@@ -33,7 +33,7 @@ description: Detection engineering, purple-team validation, and security researc
       </tbody></table></div>
       <div class="monitor-footer"><a href="{{ '/about/' | relative_url }}">[ help ]</a><a href="{{ '/projects/' | relative_url }}">[ projects ]</a><a href="{{ '/contact/' | relative_url }}">[ contact ]</a></div>
     </aside>
-    <div class="hero-console"><div class="hero-console__head"><span>$ ./explore_portfolio.sh</span><span>↑↓ HISTORY · TAB COMPLETE · CTRL K CONSOLE</span></div><div class="terminal-output" role="log" aria-live="polite"><p class="terminal-boot">[boot] RUMAIS/OS portfolio interface</p><p class="terminal-boot">[load] 12 work entries · 06 credentials</p><p class="terminal-boot">[ready] Type <strong>help</strong> to list commands.</p></div><form class="terminal-input" data-terminal-form><label for="hero-command">visitor@rumais:~$</label><input id="hero-command" name="command" type="text" autocomplete="off" spellcheck="false" placeholder="type help to explore"><button type="submit" aria-label="Run command">↵</button></form></div>
+    <div class="hero-console"><div class="hero-console__head"><span>$ ./explore_portfolio.sh</span><span>↑↓ HISTORY · TAB COMPLETE · CTRL K CONSOLE</span></div><div class="terminal-output" role="log" aria-live="polite"><p class="terminal-boot">[boot] RUMAIS/OS portfolio interface</p><p class="terminal-boot">[load] 12 work entries · 06 credentials</p><p class="terminal-boot">[ready] Choose a shortcut or type <strong>help</strong>.</p></div><div class="terminal-quick" aria-label="Terminal shortcuts"><span>TRY</span><button type="button" data-terminal-command="help">help</button><button type="button" data-terminal-command="projects">projects</button><button type="button" data-terminal-command="whoami">whoami</button></div><form class="terminal-input" data-terminal-form><label for="hero-command">visitor@rumais:~$</label><input id="hero-command" name="command" type="text" autocomplete="off" spellcheck="false" placeholder="type help to explore"><button type="submit" aria-label="Run command">↵</button></form></div>
     <div class="ember-foot"><span class="footer-command">[ system ready ]</span><div><span>LOADED MODULES</span><ul><li>Sigma</li><li>YARA</li><li>Wazuh</li><li>Atomic Red Team</li><li>VECTR</li></ul></div></div>
   </div>
 </section>
