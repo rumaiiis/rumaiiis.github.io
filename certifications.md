@@ -1,119 +1,58 @@
 ---
 layout: page
-title: /certifications
+title: Credentials
 permalink: /certifications/
+description: Certifications, skills, tooling and training.
 ---
+<header class="page-hero">
+  <p class="eyebrow">$ ls /opt/certs  # {{ site.data.certs.size }} certifications</p>
+  <h1>Credentials &amp; skills</h1>
+  <p class="lede">Certifications, the platforms I work in every day, and the training and events that shaped how I work.</p>
+</header>
 
-<section class="page-hero panel">
-  <p class="eyebrow">root@rumais:~# ls /opt/credentials</p>
-  <h1>Certifications</h1>
-  <p>Certifications, platforms, and field training that support detection engineering, purple-team operations, and security validation.</p>
-</section>
-
-<section class="content-grid">
-  <article class="panel">
-    <h2>Verified Credentials</h2>
-    <div class="credential-grid">
-      <a class="credential-card credential-card-featured credential-link" href="https://www.credly.com/badges/5a86a15e-c149-4314-ba23-e40ad9f26d44/linked_in?t=sr5uko" target="_blank" rel="noopener noreferrer">
-        <span class="credential-year">2026</span>
-        <img src="/assets/images/gcfa.png" alt="GCFA badge" class="credential-badge-image">
-        <strong>GIAC Certified Forensic Analyst</strong>
-        <span>GCFA</span>
-      </a>
-      <div class="credential-card">
-        <span class="credential-year">2022</span>
-        <img src="/assets/images/providers/ec-council.png" alt="EC-Council logo" class="provider-logo-image">
-        <strong>Certified Penetration Testing Professional</strong>
-        <span>CPENTv1 | EC-Council</span>
-      </div>
-      <div class="credential-card">
-        <span class="credential-year">2021</span>
-        <img src="/assets/images/providers/ec-council.png" alt="EC-Council logo" class="provider-logo-image">
-        <strong>Certified Ethical Hacker</strong>
-        <span>CEH v11 | EC-Council</span>
-      </div>
-      <div class="credential-card">
-        <span class="credential-year">2022</span>
-        <img src="/assets/images/providers/microsoft.ico" alt="Microsoft logo" class="provider-logo-image">
-        <strong>Microsoft Security, Compliance, and Identity Fundamentals</strong>
-        <span>SC-900</span>
-      </div>
-      <div class="credential-card">
-        <span class="credential-year">2022</span>
-        <img src="/assets/images/providers/microsoft.ico" alt="Microsoft logo" class="provider-logo-image">
-        <strong>Microsoft Azure Fundamentals</strong>
-        <span>AZ-900</span>
-      </div>
-      <div class="credential-card">
-        <span class="credential-year">2021</span>
-        <img src="/assets/images/providers/fortinet.ico" alt="Fortinet logo" class="provider-logo-image">
-        <strong>Fortinet Network Security Expert Level 1</strong>
-        <span>Certified Associate</span>
-      </div>
+<div class="cert-grid">
+  {%- for c in site.data.certs -%}
+  {%- if c.url -%}<a class="card cert{% if c.featured %} cert--featured{% endif %}" href="{{ c.url }}" target="_blank" rel="noopener noreferrer">{%- else -%}<div class="card cert">{%- endif -%}
+    <div class="cert__top">
+      {%- if c.logo != "" -%}<img src="{{ c.logo | relative_url }}" alt="" width="40" height="40">{%- else -%}<span class="cert__ph mono" aria-hidden="true">{{ c.code | slice: 0, 3 }}</span>{%- endif -%}
+      <span class="mono cert__yr">{{ c.year }}</span>
     </div>
-  </article>
+    <strong class="cert__code">{{ c.code }}</strong>
+    <span class="cert__name">{{ c.name }}</span>
+    <span class="cert__issuer">{{ c.issuer }}{% if c.url %} · Verify on Credly ↗{% endif %}</span>
+  {%- if c.url -%}</a>{%- else -%}</div>{%- endif -%}
+  {%- endfor -%}
+</div>
 
-  <article class="panel">
-    <h2>Skills</h2>
-    <div class="tag-list">
-      <span class="tag">SOC Monitoring</span>
-      <span class="tag">SIEM Engineering</span>
-      <span class="tag">Purple Team Ops</span>
-      <span class="tag">MITRE ATT&amp;CK</span>
-      <span class="tag">Attack Simulation</span>
-      <span class="tag">Ransomware Simulation</span>
-      <span class="tag">Threat Detection</span>
-      <span class="tag">Response Engineering</span>
-      <span class="tag">Detection Engineering</span>
-      <span class="tag">Threat Hunting</span>
-      <span class="tag">Adversary Emulation</span>
-      <span class="tag">Malware Analysis</span>
-      <span class="tag">Phishing Analysis</span>
-      <span class="tag">IOC Extraction</span>
-      <span class="tag">Rule Development</span>
-      <span class="tag">Security Integrations</span>
-      <span class="tag">XDR Operations</span>
-      <span class="tag">EDR Validation</span>
-      <span class="tag">OSINT Research</span>
-      <span class="tag">Vulnerability Assessment</span>
-      <span class="tag">Penetration Testing</span>
-      <span class="tag">Digital Forensics</span>
-    </div>
-  </article>
+<section class="section section--tight">
+  <header class="sec-head"><p class="sec-head__idx mono">$ which --all tools</p><h2>What I work with</h2></header>
+  <div class="stack">
+    <div class="stack__row"><h3>Detection &amp; SIEM</h3><ul class="tags tags--lg"><li>Wazuh</li><li>Microsoft Sentinel</li><li>Sigma</li><li>YARA</li><li>KQL</li><li>MISP</li><li>Azure Defender</li></ul></div>
+    <div class="stack__row"><h3>EDR / XDR</h3><ul class="tags tags--lg"><li>CrowdStrike</li><li>SentinelOne</li><li>Wazuh agents</li></ul></div>
+    <div class="stack__row"><h3>Adversary emulation</h3><ul class="tags tags--lg"><li>Atomic Red Team</li><li>VECTR</li><li>OpenAEV</li><li>MITRE ATT&amp;CK</li></ul></div>
+    <div class="stack__row"><h3>Offensive &amp; analysis</h3><ul class="tags tags--lg"><li>Burp Suite</li><li>Metasploit</li><li>Nmap</li><li>Nessus</li><li>SQLMap</li><li>Gobuster</li><li>Wireshark</li><li>Ghidra</li><li>Maltego</li><li>Hydra</li></ul></div>
+    <div class="stack__row"><h3>Languages &amp; OS</h3><ul class="tags tags--lg"><li>Python</li><li>Bash</li><li>PowerShell</li><li>C/C++</li><li>Linux</li><li>Windows</li></ul></div>
+  </div>
 </section>
 
-<section class="content-grid">
-  <article class="panel">
-    <h2>Security Stack</h2>
-    <p>CrowdStrike, SentinelOne, Wazuh, MISP, Atomic Red Team, Vectr, Azure Defender, GuardYoo, OpenCVE, Uptime Kuma</p>
-  </article>
-
-  <article class="panel">
-    <h2>Analysis Toolset</h2>
-    <p>Nmap, Nessus, Metasploit, Burp Suite, Acunetix, SQLMap, Nikto, Gobuster, John the Ripper, Hydra, Maltego, Wireshark, Dirsearch, Dirb, Ghidra, YARA, Sigma</p>
-  </article>
-</section>
-
-<section class="content-grid">
-  <article class="panel">
-    <h2>Training</h2>
-    <ul>
-      <li>Practical Ethical Hacking (TCM Security)</li>
-      <li>Penetration Testing Student (INE)</li>
-      <li>CEH, Reteam Hacker Academy</li>
-      <li>Cyber Security Course Volume 1 - Hackers Exposed by StationX</li>
-      <li>Active engagement in TryHackMe and Hack The Box</li>
+<section class="section section--tight split">
+  <div>
+    <header class="sec-head"><p class="sec-head__idx mono">$ cat training.txt</p><h2>Courses</h2></header>
+    <ul class="bullets">
+      <li>Practical Ethical Hacking, TCM Security</li>
+      <li>Penetration Testing Student, INE</li>
+      <li>CEH, Redteam Hacker Academy</li>
+      <li>The Complete Cyber Security Course Vol. 1: Hackers Exposed, StationX</li>
+      <li>Ongoing practice on TryHackMe and Hack The Box</li>
     </ul>
-  </article>
-
-  <article class="panel">
-    <h2>Events</h2>
-    <ul>
-      <li>Red Team Security Summit 2020</li>
-      <li>Cyber Red Teaming and Art of Ethical Hacking workshop, Red Team Security Summit 2020</li>
-      <li>Cyber Security and Career Awareness workshop, ISOEH Indian School of Ethical Hacking</li>
-      <li>Cyber Sanjivani competition participant, Surat City Police and Cyber Suraksha Setu</li>
-      <li>"The Four Horsemen of Risk Management", Nathan Sweaney, Wild West Hackin' Fest</li>
+  </div>
+  <div>
+    <header class="sec-head"><p class="sec-head__idx mono">$ cat events.txt</p><h2>Community</h2></header>
+    <ul class="bullets">
+      <li>Red Team Security Summit 2020, including the Cyber Red Teaming and Art of Ethical Hacking workshop</li>
+      <li>Cyber Security and Career Awareness workshop, ISOEH</li>
+      <li>Cyber Sanjivani competition, Surat City Police &amp; Cyber Suraksha Setu</li>
+      <li>"The Four Horsemen of Risk Management", Wild West Hackin' Fest</li>
     </ul>
-  </article>
+  </div>
 </section>

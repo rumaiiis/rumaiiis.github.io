@@ -1,4 +1,46 @@
-<footer class="ember-footer">
-  <div><strong>Rumais</strong><span>Cyber Threat Detection Engineer</span></div>
-  <nav aria-label="Social links"><button type="button" class="matrix-toggle" data-matrix-toggle aria-label="Pause matrix animation" aria-pressed="true">[ matrix: on ]</button><a href="https://github.com/rumaiiis" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/rumais-pp/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://tryhackme.com/p/rumais" target="_blank" rel="noopener noreferrer">TryHackMe ↗</a></nav>
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__id">
+      <strong>Rumais</strong>
+      <span>Cyber Threat Detection Engineer &amp; Incident Responder</span>
+    </div>
+    <nav class="footer__links" aria-label="Elsewhere">
+      <a href="https://github.com/rumaiiis" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/rumais-pp/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://tryhackme.com/p/rumais" target="_blank" rel="noopener noreferrer">TryHackMe</a>
+      <a href="https://www.credly.com/badges/5a86a15e-c149-4314-ba23-e40ad9f26d44/linked_in?t=sr5uko" target="_blank" rel="noopener noreferrer">Credly</a>
+    </nav>
+    <p class="footer__note">Client work is described by industry only. No client data, hostnames or internal rules are published here.</p>
+  </div>
 </footer>
+
+<dialog class="palette" id="palette" aria-label="Quick navigation">
+  <form class="palette__search" method="dialog">
+    <span aria-hidden="true">›</span>
+    <input id="palette-input" type="text" placeholder="Jump to a page, project or room…" autocomplete="off" spellcheck="false" aria-label="Search the site">
+    <kbd>Esc</kbd>
+  </form>
+  <ul class="palette__list" id="palette-list" role="listbox" aria-label="Results"></ul>
+  <script type="application/json" id="palette-data">[
+    {"t":"Home","s":"Page","u":"{{ '/' | relative_url }}"},
+    {"t":"Work & case studies","s":"Page","u":"{{ '/projects/' | relative_url }}"},
+    {"t":"Experience","s":"Page","u":"{{ '/experience/' | relative_url }}"},
+    {"t":"Writeups hub","s":"Page","u":"{{ '/writeups/' | relative_url }}"},
+    {"t":"TryHackMe archive","s":"Writeups","u":"{{ '/writeups/tryhackme/' | relative_url }}"},
+    {"t":"Advent of Cyber","s":"Writeups","u":"{{ '/writeups/advent-of-cyber/' | relative_url }}"},
+    {"t":"Hack The Box","s":"Writeups","u":"{{ '/writeups/htb/' | relative_url }}"},
+    {"t":"Playbooks","s":"Writeups","u":"{{ '/writeups/playbooks/' | relative_url }}"},
+    {"t":"Automation scripts","s":"Writeups","u":"{{ '/writeups/automation/' | relative_url }}"},
+    {"t":"Credentials","s":"Page","u":"{{ '/certifications/' | relative_url }}"},
+    {"t":"About","s":"Page","u":"{{ '/about/' | relative_url }}"},
+    {"t":"Contact","s":"Page","u":"{{ '/contact/' | relative_url }}"},
+    {%- for p in site.data.projects %}
+    {"t":{{ p.title | jsonify }},"s":"Project","u":"{{ '/projects/' | relative_url }}#{{ p.id }}"},
+    {%- endfor %}
+    {%- for r in site.data.tryhackme_rooms %}
+    {"t":{{ r.display_name | jsonify }},"s":"TryHackMe","u":"{{ r.url | relative_url }}"},
+    {%- endfor %}
+    {"t":"GitHub","s":"External","u":"https://github.com/rumaiiis"},
+    {"t":"LinkedIn","s":"External","u":"https://www.linkedin.com/in/rumais-pp/"}
+  ]</script>
+</dialog>

@@ -1,0 +1,15 @@
+{%- assign p = include.p -%}
+<article class="card work-card" id="{{ p.id }}" data-group="{{ p.group }}">
+  <div class="work-card__top"><span class="chip chip--{{ p.group }}">{{ p.label }}</span><span class="work-card__src">{{ p.source }}</span></div>
+  <h3>{{ p.title }}</h3>
+  <p>{{ p.summary }}</p>
+  <ul class="tags" aria-label="Tools">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+  {%- if include.full -%}
+  <details class="steps">
+    <summary>How I approach it <span aria-hidden="true">+</span></summary>
+    <ol>{% for s in p.steps %}<li><strong>{{ s[0] }}</strong><span>{{ s[1] }}</span></li>{% endfor %}</ol>
+  </details>
+  {%- else -%}
+  <a class="link-arrow work-card__more" href="{{ '/projects/' | relative_url }}#{{ p.id }}">Read the case study <span aria-hidden="true">→</span></a>
+  {%- endif -%}
+</article>

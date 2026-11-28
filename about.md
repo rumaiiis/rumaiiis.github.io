@@ -1,113 +1,36 @@
 ---
 layout: page
-title: /about
+title: About
 permalink: /about/
+description: About Rumais, Cyber Threat Detection Engineer and Incident Responder.
 ---
+<header class="page-hero">
+  <p class="eyebrow">$ cat /etc/motd</p>
+  <h1>Defender who thinks like an attacker.</h1>
+  <p class="lede">I'm Rumais, a Cyber Threat Detection Engineer and Incident Responder. I started in network engineering, moved into web application testing and VAPT, and spent the last four years in a managed CSOC writing the rules that decide what analysts see and working the incidents those rules uncover.</p>
+</header>
 
-<section class="page-hero panel">
-  <p class="eyebrow">root@rumais:~# cat /etc/profile</p>
-  <h1>Profile</h1>
-  <p>Cyber Threat Detection Engineer with experience in SOC monitoring, SIEM deployment, threat simulation, malware analysis, and purple-team validation.</p>
-</section>
-
-<section class="content-grid">
-  <article class="panel profile-panel profile-panel-featured">
-    <h2>Identity</h2>
-    <div class="profile-console">
-      <div class="profile-line">
-        <span class="profile-key">name</span>
-        <strong>Rumais</strong>
-      </div>
-      <div class="profile-line">
-        <span class="profile-key">role</span>
-        <strong>Cyber Threat Detection Engineer</strong>
-      </div>
-      <div class="profile-line">
-        <span class="profile-key">website</span>
-        <a href="https://rumaiiis.github.io" target="_blank" rel="noopener noreferrer">rumaiiis.github.io</a>
-      </div>
-      <div class="profile-line">
-        <span class="profile-key">github</span>
-        <a href="https://github.com/rumaiiis" target="_blank" rel="noopener noreferrer">github.com/rumaiiis</a>
-      </div>
-      <div class="profile-line">
-        <span class="profile-key">linkedin</span>
-        <a href="https://www.linkedin.com/in/rumais-pp/" target="_blank" rel="noopener noreferrer">linkedin.com/in/rumais-pp</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="panel profile-panel">
-    <h2>Snapshot</h2>
-    <div class="profile-metrics">
-      <div class="profile-metric">
-        <span class="profile-metric-value">SOC</span>
-        <span class="profile-metric-label">Monitoring and response support</span>
-      </div>
-      <div class="profile-metric">
-        <span class="profile-metric-value">SIEM</span>
-        <span class="profile-metric-label">Deployment and integration</span>
-      </div>
-      <div class="profile-metric">
-        <span class="profile-metric-value">EDR/XDR</span>
-        <span class="profile-metric-label">CrowdStrike, SentinelOne, Wazuh</span>
-      </div>
-      <div class="profile-metric">
-        <span class="profile-metric-value">THREAT SIM</span>
-        <span class="profile-metric-label">Atomic Red Team, VECTR, ATT&amp;CK validation</span>
-      </div>
-    </div>
-  </article>
-</section>
-
-<section class="content-grid">
-  <article class="panel">
-    <h2>Core Work</h2>
-    <ul>
-      <li>Build detection logic around real attacker behavior and telemetry.</li>
-      <li>Support SOC monitoring and managed CSOC operations.</li>
-      <li>Deploy and integrate SIEM and security tooling.</li>
-      <li>Run purple-team operations and attack simulation exercises.</li>
-      <li>Execute ransomware simulations and ATT&amp;CK-based validation.</li>
-      <li>Analyze malware, extract IOCs, and write detection rules.</li>
-    </ul>
-  </article>
-
-  <article class="panel">
-    <h2>Approach</h2>
-    <p>I focus on practical security work: validate controls, identify blind spots, improve detections, and make defensive workflows more effective during real incidents and simulations.</p>
-    <div class="tag-list">
-      <span class="tag">Detection Engineering</span>
-      <span class="tag">Purple Team Ops</span>
-      <span class="tag">Threat Simulation</span>
-      <span class="tag">Malware Analysis</span>
-      <span class="tag">Phishing Analysis</span>
-      <span class="tag">IOC Extraction</span>
-    </div>
-  </article>
-</section>
-
-<section class="content-grid">
-  <article class="panel">
-    <h2>Technical Stack</h2>
-    <p><strong>Languages:</strong> Python, Bash, C/C++</p>
-    <p><strong>Operating Systems:</strong> Kali, Parrot, Ubuntu, Windows, CentOS, Fedora</p>
-    <p><strong>Security Platforms:</strong> CrowdStrike, SentinelOne, Wazuh, MISP, Azure Defender, Atomic Red Team, Vectr, GuardYoo, OpenCVE, Uptime Kuma</p>
-    <p><strong>Tools:</strong> Nmap, Nessus, Burp Suite, Metasploit, SQLMap, Nikto, Gobuster, Wireshark, Ghidra, YARA, Sigma</p>
-  </article>
-
-  <article class="panel terminal-panel">
-    <h2>Working Principle</h2>
-    <p>Use attacker behavior, telemetry, and incident findings to improve visibility, detection quality, and response time.</p>
-  </article>
-</section>
-
-<section class="panel terminal-panel">
-  <h2>Public Links</h2>
-  <div class="access-links access-links-wide">
-    <a href="https://rumaiiis.github.io" target="_blank" rel="noopener noreferrer">website</a>
-    <a href="https://github.com/rumaiiis" target="_blank" rel="noopener noreferrer">github</a>
-    <a href="https://www.linkedin.com/in/rumais-pp/" target="_blank" rel="noopener noreferrer">linkedin</a>
-    <a href="https://tryhackme.com/p/rumais" target="_blank" rel="noopener noreferrer">tryhackme</a>
+<div class="split split--about">
+  <div class="prose">
+    <h2>How I work</h2>
+    <p>Good detections start with how an attack really runs. When a new threat or CVE lands, I reproduce it in a lab, look at what it leaves in the logs, and write logic that catches the behaviour rather than one brittle indicator. Then I tune it until analysts trust it. Usually that takes days, not weeks.</p>
+    <p>When something does get through, I switch to incident response: scope it, advise on containment, rebuild the timeline from Windows artefacts and event logs, and find the root cause. GCFA training backs that work, and every incident leaves behind at least one new detection.</p>
+    <p>I also like testing my own work. Purple-team engagements, EDR bypass proofs of concept and ransomware simulations show where coverage is thin, and those gaps become the next set of rules.</p>
+    <p>Lately I've been focused on <strong>offensive AI agents</strong>: autonomous frameworks that chain real hacking tools together. They're a new kind of adversary, and detecting them is the next problem I want to keep working on.</p>
+    <h2>Outside the day job</h2>
+    <p>I keep my offensive skills sharp on TryHackMe and Hack The Box and write up what I learn. The <a href="{{ '/writeups/' | relative_url }}">writeups archive</a> has 70+ rooms grouped by track.</p>
   </div>
-</section>
+  <aside class="card facts">
+    <h2 class="facts__title mono">rumais.profile</h2>
+    <dl>
+      <div><dt>Role</dt><dd>Detection Engineer &amp; Incident Responder</dd></div>
+      <div><dt>Focus</dt><dd>Detection engineering · IR / DFIR · SIEM · purple team</dd></div>
+      <div><dt>Certified</dt><dd>GCFA · CPENT · CEH</dd></div>
+      <div><dt>Education</dt><dd>BSc Computer Science, Andhra University</dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/rumaiiis" target="_blank" rel="noopener noreferrer">rumaiiis</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/rumais-pp/" target="_blank" rel="noopener noreferrer">rumais-pp</a></dd></div>
+      <div><dt>TryHackMe</dt><dd><a href="https://tryhackme.com/p/rumais" target="_blank" rel="noopener noreferrer">rumais</a></dd></div>
+    </dl>
+    <a class="btn btn--primary btn--block" href="{{ '/contact/' | relative_url }}">[ ./contact ]</a>
+  </aside>
+</div>

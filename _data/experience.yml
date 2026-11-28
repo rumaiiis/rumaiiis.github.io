@@ -1,0 +1,48 @@
+- org: DTS Solution
+  role: Cyber Threat Detection Engineer
+  dates: Feb 2023 – Dec 2026
+  place: Dubai, UAE
+  kind: work
+  points:
+    - Detection engineer in the HawkEye managed CSOC / XDR team, covering 15+ enterprise clients across banking, aviation, oil & gas, telecoms and investment.
+    - Wrote 750+ custom detection rules (Wazuh XML, Sigma, YARA, Microsoft Sentinel) at roughly four a week, often within days of a new threat or CVE going public.
+    - Covered APT28, APT34, APT37, Sandworm, FIN7, ransomware families such as Medusa, BlackSuit, Ryuk and Lynx, npm supply-chain attacks, and offensive AI agent frameworks.
+    - Built custom Wazuh decoders and rules for Darktrace, Dragos (OT), Cisco FTD/FMC, Citrix NetScaler, CyberArk, Thycotic, Zscaler, Kubernetes and more.
+    - Handled incident response for clients: triage, scoping, containment advice and root-cause analysis, plus compromise assessments built on Windows forensic artefacts, event logs and malware triage.
+    - Ran purple-team engagements with Atomic Red Team, VECTR and OpenAEV; one bank engagement found 11 attack test cases that existing controls missed.
+    - Automated the boring parts in Python and Bash: API log collectors, MISP IOC ingestion, ATT&CK remapping and multi-client rule sync.
+
+- org: Thomsun InfoCare LLP
+  role: Cyber Security Engineer (from Intern)
+  dates: Dec 2021 – Jul 2022
+  place: India
+  kind: work
+  points:
+    - Tested ERP application modules through vulnerability assessment and penetration testing.
+    - Collected OSINT for client engagements and delivered actionable intelligence reports.
+    - Authored technical research on Log4j (CVE-2021-44228) and built proof-of-concept material around it.
+
+- org: Virtually Testing Foundation
+  role: Web Application Penetration Testing Intern
+  dates: Oct 2021 – Dec 2021
+  place: Remote
+  kind: work
+  points:
+    - Trained on the OWASP Top 10, web exploitation and professional security reporting.
+    - Built a hands-on testing workflow around Burp Suite and common web assessment techniques.
+
+- org: Soften Technologies
+  role: Junior Network Engineer
+  dates: Oct 2020 – Mar 2021
+  place: India
+  kind: work
+  points:
+    - Monitored, implemented and configured network devices in a live production environment.
+    - Resolved network issues while keeping uptime, performance and baseline security.
+
+- org: Andhra University
+  role: BSc Computer Science
+  dates: 2017 – 2020
+  place: India
+  kind: education
+  points: []

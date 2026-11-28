@@ -1,30 +1,25 @@
 ---
 layout: page
-title: /advent
+title: Advent of Cyber
 permalink: /writeups/advent-of-cyber/
+description: TryHackMe Advent of Cyber day-by-day writeups.
 ---
+{%- assign seasonal = site.posts | where: "writeup_type", "seasonal" | sort: "date" -%}
+{%- assign groups = seasonal | group_by: "series" -%}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/writeups/' | relative_url }}">Writeups</a><span>/</span><span aria-current="page">Advent of Cyber</span></nav>
+<header class="page-hero">
+  <p class="eyebrow">$ ls ./writeups/advent-of-cyber  # {{ seasonal.size }} posts</p>
+  <h1>Advent of Cyber</h1>
+  <p class="lede">TryHackMe's December events, written up one day at a time.</p>
+</header>
 
-<section class="page-hero panel">
-  <p class="eyebrow">root@rumais:~# query writeups --series seasonal</p>
-  <h1>Advent and Seasonal Challenges</h1>
-  <p>TryHackMe seasonal challenge archives including Advent of Cyber and similar event-based learning tracks.</p>
-</section>
-
-{% assign seasonal_posts = site.posts | where_exp: "post", "post.writeup_type == 'seasonal'" %}
-{% assign grouped_series = seasonal_posts | group_by: "series" %}
-
-{% for group in grouped_series %}
-<section class="panel">
-  <h2>{{ group.name }}</h2>
-  <div class="writeup-list">
-    {% for post in group.items %}
-      <article class="writeup-card">
-        <span class="writeup-label">Seasonal</span>
-        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-        <p class="writeup-meta">{{ post.event_day }}</p>
-        <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
-      </article>
-    {% endfor %}
+{%- for g in groups -%}
+<section class="room-group">
+  <header class="room-group__head"><h2>{{ g.name }}</h2><p>{{ g.items.size }} days</p></header>
+  <div class="rooms">
+    {%- for post in g.items -%}
+    <a class="room" href="{{ post.url | relative_url }}"><strong>{{ post.event_day }}</strong><span class="mono">{{ post.date | date: "%b %Y" }}</span></a>
+    {%- endfor -%}
   </div>
 </section>
-{% endfor %}
+{%- endfor -%}

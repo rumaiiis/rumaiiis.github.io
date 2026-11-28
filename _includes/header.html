@@ -1,15 +1,18 @@
-{%- assign page_paths = site.header_pages | default: default_paths -%}
-{%- assign nav_pages = site.html_pages | concat: site.pages -%}
-<header class="ember-nav{% if page.url == '/' %} ember-nav--overlay{% endif %}">
-  <a class="ember-brand" href="{{ '/' | relative_url }}" aria-label="Rumais home">
-    <span>RUMAIS<span class="brand-cursor" aria-hidden="true">_</span></span>
-  </a>
-  <nav class="ember-nav__pill" id="primary-nav" aria-label="Primary navigation">
-    <ul>{%- for path in page_paths -%}{%- assign my_page = nav_pages | where: "path", path | first -%}{%- if my_page.title -%}<li><a{% if page.url == my_page.url %} class="active" aria-current="page"{% endif %} href="{{ my_page.url | relative_url }}">{{ my_page.nav_title | default: my_page.title | remove_first: '/' | escape }}</a></li>{%- endif -%}{%- endfor -%}</ul>
-  </nav>
-  <div class="ember-nav__actions">
-    <button class="terminal-launch" type="button" aria-label="Open command terminal" data-terminal-open>&gt;_ terminal</button>
-    <a class="ember-btn ember-btn--light nav-contact" href="{{ '/contact/' | relative_url }}">[ establish link ]</a>
-    <button class="ember-menu" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span></button>
+{%- assign u = page.url -%}
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Rumais, home"><span class="t-green">rumais@soc</span><span class="t-dim">:</span><span class="t-cyan">~</span><span class="t-dim">$</span><span class="cursor" aria-hidden="true"></span></a>
+    <nav class="nav__links" id="nav-links" aria-label="Primary">
+      <a href="{{ '/projects/' | relative_url }}"{% if u contains '/projects/' %} aria-current="page"{% endif %}>./work</a>
+      <a href="{{ '/experience/' | relative_url }}"{% if u contains '/experience/' %} aria-current="page"{% endif %}>./experience</a>
+      <a href="{{ '/writeups/' | relative_url }}"{% if u contains '/writeups/' %} aria-current="page"{% endif %}>./writeups</a>
+      <a href="{{ '/certifications/' | relative_url }}"{% if u contains '/certifications/' %} aria-current="page"{% endif %}>./certs</a>
+      <a href="{{ '/about/' | relative_url }}"{% if u contains '/about/' %} aria-current="page"{% endif %}>./about</a>
+      <a href="{{ '/contact/' | relative_url }}"{% if u contains '/contact/' %} aria-current="page"{% endif %}>./contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="kbd-btn" type="button" data-palette-open aria-label="Open quick navigation">[ctrl+k] <span>search</span></button>
+      <button class="nav__toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu">[ menu ]</button>
+    </div>
   </div>
 </header>

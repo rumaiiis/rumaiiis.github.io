@@ -1,0 +1,43 @@
+- name: GIAC Certified Forensic Analyst
+  code: GCFA
+  issuer: GIAC
+  year: Jan 2025
+  logo: /assets/images/gcfa.png
+  url: https://www.credly.com/badges/5a86a15e-c149-4314-ba23-e40ad9f26d44/linked_in?t=sr5uko
+  featured: true
+
+- name: Certified Penetration Testing Professional
+  code: CPENT
+  issuer: EC-Council
+  year: Nov 2022
+  logo: /assets/images/providers/ec-council.png
+
+- name: Certified Ethical Hacker
+  code: CEH v11
+  issuer: EC-Council
+  year: Feb 2021
+  logo: /assets/images/providers/ec-council.png
+
+- name: Practical Ethical Hacking
+  code: PEH
+  issuer: TCM Security
+  year: Course
+  logo: ""
+
+- name: Security, Compliance & Identity Fundamentals
+  code: SC-900
+  issuer: Microsoft
+  year: 2022
+  logo: /assets/images/providers/microsoft.ico
+
+- name: Azure Fundamentals
+  code: AZ-900
+  issuer: Microsoft
+  year: 2022
+  logo: /assets/images/providers/microsoft.ico
+
+- name: Network Security Expert Level 1
+  code: NSE 1
+  issuer: Fortinet
+  year: 2021
+  logo: /assets/images/providers/fortinet.ico

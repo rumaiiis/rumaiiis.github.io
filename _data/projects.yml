@@ -1,0 +1,225 @@
+# Selected work. `group` drives the filters on /projects/; `featured` puts a card on the home page.
+- id: ai-agent-detections
+  title: Detecting Offensive AI Agents
+  group: detection
+  label: Emerging threats
+  source: DTS Solution
+  featured: true
+  summary: Detection coverage for autonomous offensive AI frameworks such as PentAGI, HexStrike, Strix, CyberStrikeAI and Cairn, built from how they drive real tooling on a host.
+  tags: [AI agents, Sigma, Wazuh]
+  steps:
+    - [Study the framework, Run the agent in a lab and record which tools it launches and how.]
+    - [Find the fingerprints, Pick artefacts that are stable, like server scripts, tool chains and parent processes.]
+    - [Write layered rules, Pair exact framework indicators with broader behaviour such as rapid recon-tool bursts.]
+    - [Replay and tune, Re-run the agent and benign admin activity to check hits and noise.]
+    - [Ship and map, Deploy across clients and map each rule to ATT&CK.]
+
+- id: detection-rules
+  title: 750+ Detection Rules
+  group: detection
+  label: Detection engineering
+  source: DTS Solution
+  featured: true
+  summary: Rules in Wazuh XML, Sigma, YARA and Microsoft Sentinel for APT28, APT34, Sandworm, FIN7, ransomware crews, npm supply-chain attacks and fresh CVEs, often shipped within days of disclosure.
+  tags: [Sigma, Wazuh, Sentinel, ATT&CK]
+  steps:
+    - [Review the behaviour, Start from investigation findings or a specific attacker technique.]
+    - [Locate telemetry, Check which events and fields defenders can actually collect.]
+    - [Write Sigma logic, Express the behaviour as readable conditions and useful selections.]
+    - [Check signal quality, Review matches and adjust conditions that create avoidable noise.]
+    - [Hand off the detection, Document the intent so analysts can triage the signal.]
+
+- id: incident-response
+  title: Incident Response & Compromise Assessments
+  group: response
+  label: IR / DFIR
+  source: DTS Solution
+  featured: true
+  summary: Incident triage, scoping, containment advice and root-cause analysis for 15+ enterprise clients, plus compromise assessments. Every finding ends up as a new detection and a remediation report.
+  tags: [DFIR, Windows forensics, Event logs, GCFA]
+  steps:
+    - [Triage and scope, Confirm what happened and work out which hosts, accounts and data are involved.]
+    - [Advise containment, Give the client clear steps to stop the spread without destroying evidence.]
+    - [Work the artefacts, Rebuild the timeline from Windows forensic artefacts and event logs.]
+    - [Triage the malware, Pull samples apart in Ghidra and sandboxes and extract IOCs.]
+    - [Close the loop, Find the root cause and turn it into detections and a remediation report.]
+
+- id: malware-analysis
+  title: Malware Analysis & YARA
+  group: response
+  label: Malware triage
+  source: DTS Solution
+  featured: false
+  summary: Take samples apart in Ghidra and sandboxes, pull out indicators worth keeping, and turn stable patterns into YARA rules.
+  tags: [Ghidra, YARA, IOC]
+  steps:
+    - [Inspect the sample, Use static analysis and Ghidra to understand relevant behaviour.]
+    - [Extract indicators, Record useful strings, artefacts and behaviour from the analysis.]
+    - [Choose stable patterns, Avoid indicators that are too generic for a useful rule.]
+    - [Write YARA logic, Turn selected patterns into a reusable detection rule.]
+    - [Review the finding, Connect the rule and indicators to investigation context.]
+
+- id: purple-team
+  title: Purple Team Validation
+  group: validation
+  label: Adversary emulation
+  source: DTS Solution
+  featured: true
+  summary: Adversary behaviour mapped to ATT&CK, run with Atomic Red Team and OpenAEV, and tracked in VECTR. One engagement at a bank found 11 attack test cases that existing controls missed.
+  tags: [ATT&CK, Atomic Red Team, VECTR, OpenAEV]
+  steps:
+    - [Select behaviour, Choose adversary techniques relevant to the environment.]
+    - [Map to ATT&CK, Give each test a shared reference for offensive and defensive teams.]
+    - [Run controlled tests, Use emulation tools to exercise the selected behaviour.]
+    - [Inspect visibility, Compare the test activity with the available detections and logs.]
+    - [Record gaps, Capture where coverage needs tuning or new telemetry.]
+
+- id: ransomware-simulation
+  title: Ransomware Simulation
+  group: validation
+  label: Response readiness
+  source: DTS Solution
+  featured: false
+  summary: Exercise ransomware attack paths in a controlled scope to expose gaps in detection and response coverage.
+  tags: [Emulation, Validation, Response]
+  steps:
+    - [Define a safe scope, Choose controlled ransomware-related behaviours and attack paths.]
+    - [Prepare observations, Identify the security controls and signals to watch.]
+    - [Exercise the path, Run the planned simulation without touching production data.]
+    - [Compare signals, Check whether the activity appeared in the expected workflow.]
+    - [Summarise gaps, Translate missed or weak signals into defensive improvements.]
+
+- id: crowdstrike-evaluation
+  title: CrowdStrike EDR Bypass PoC
+  group: validation
+  label: Control evaluation
+  source: DTS Solution
+  featured: true
+  summary: A PowerShell proof of concept, recorded as a video demo, that got past an EDR's default detections. The gaps it showed fed straight into new detection logic.
+  tags: [CrowdStrike, PowerShell, EDR]
+  steps:
+    - [Plan PowerShell tests, Choose controlled behaviours for the platform evaluation.]
+    - [Execute the tests, Run the evaluation and capture what the platform reports.]
+    - [Inspect detections, Compare observed alerts with the activity exercised.]
+    - [Identify gaps, Note behaviour that needs better visibility or logic.]
+    - [Strengthen detection, Use the findings to guide defensive rule changes.]
+
+- id: detection-tooling
+  title: Detection Automation Tooling
+  group: operations
+  label: Automation
+  source: DTS Solution
+  featured: false
+  summary: Python and Bash tooling around the detection pipeline, including API log collectors (NinjaOne, Sophos), MISP IOC automation, a national CERT advisory feed, ATT&CK remapping and multi-client rule sync.
+  tags: [Python, Bash, MISP, APIs]
+  steps:
+    - [Spot the repetition, Find the manual steps analysts repeat for every client or advisory.]
+    - [Collect via API, Pull logs and alerts from platforms that lack a native SIEM connector.]
+    - [Enrich and map, Push IOCs into MISP and keep ATT&CK mappings in step with framework updates.]
+    - [Sync rules, Roll rule changes out consistently across many client deployments.]
+    - [Keep it boring, Log, schedule and document so the tooling runs without babysitting.]
+
+- id: siem-integration
+  title: Wazuh Decoders & SIEM Integration
+  group: operations
+  label: SIEM engineering
+  source: DTS Solution
+  featured: true
+  summary: Custom Wazuh decoders and rules for Darktrace, Dragos (OT), Cisco FTD/FMC, Citrix NetScaler, CyberArk, Thycotic, Veeam, Zscaler, Kubernetes and more, so analysts get parsed fields they can investigate with.
+  tags: [Wazuh, Decoders, OT, Integration]
+  steps:
+    - [Identify sources, Select platforms and log streams useful to SOC monitoring.]
+    - [Connect telemetry, Bring the signals into the SIEM workflow.]
+    - [Check field quality, Review parsing, context and consistency across sources.]
+    - [Build visibility, Organise the signals so analysts can investigate an alert.]
+    - [Review operations, Adjust the integration around real triage needs.]
+
+- id: xdr-operations
+  title: HawkEye CSOC & XDR Operations
+  group: operations
+  label: Managed defence
+  source: DTS Solution
+  featured: false
+  summary: Managed CSOC and XDR coverage as part of the HawkEye team, from first signal through triage and escalation.
+  tags: [CSOC, XDR, Triage]
+  steps:
+    - [Receive the signal, Start from activity surfaced by managed CSOC or XDR coverage.]
+    - [Check context, Review the endpoint, timeline and related observations.]
+    - [Triage the event, Separate expected activity from suspicious behaviour.]
+    - [Escalate findings, Route relevant investigation context into response.]
+    - [Improve coverage, Feed recurring patterns back into detection engineering.]
+
+- id: security-pocs
+  title: Sandboxing & Phishing POCs
+  group: operations
+  label: Tool evaluation
+  source: DTS Solution
+  featured: false
+  summary: Proof-of-concept evaluations of malware sandboxing and phishing analysis tooling, judged on what helps a defender.
+  tags: [Sandbox, Phishing, POC]
+  steps:
+    - [Set evaluation goals, Define what sandboxing or phishing analysis should answer.]
+    - [Prepare test material, Use suitable samples and messages for the proof of concept.]
+    - [Run the workflow, Observe the analysis steps and generated evidence.]
+    - [Assess usefulness, Check whether the output helps a defender investigate.]
+    - [Report the fit, Summarise strengths, limits and operational considerations.]
+
+- id: erp-assessment
+  title: ERP Application Assessment
+  group: offensive
+  label: Application security
+  source: Thomsun InfoCare LLP
+  featured: false
+  summary: Vulnerability assessment and penetration testing of ERP application modules, from mapping to remediation report.
+  tags: [ERP, VAPT, Web]
+  steps:
+    - [Map the modules, Identify ERP functions and entry points within the assessment scope.]
+    - [Review attack surface, Look at authentication, inputs and application behaviour.]
+    - [Validate issues, Test candidate findings rather than relying on a single indication.]
+    - [Document evidence, Record reproduction steps and affected functionality.]
+    - [Report remediation, Present actionable findings for the application team.]
+
+- id: osint-research
+  title: OSINT Collection & Reporting
+  group: offensive
+  label: Threat intelligence
+  source: Thomsun InfoCare LLP
+  featured: false
+  summary: Open-source intelligence gathered for client engagements and turned into reports a client can act on.
+  tags: [OSINT, Research, Reporting]
+  steps:
+    - [Define the question, Set the intelligence objective for the client engagement.]
+    - [Collect public data, Review relevant open sources within the agreed scope.]
+    - [Correlate findings, Connect useful observations and discard weak leads.]
+    - [Assess relevance, Explain why the finding matters to the engagement.]
+    - [Deliver a report, Turn the research into an actionable intelligence summary.]
+
+- id: log4j-research
+  title: Log4j Research & PoC
+  group: offensive
+  label: Vulnerability research
+  source: Thomsun InfoCare LLP
+  featured: false
+  summary: Technical research on Log4Shell with proof-of-concept material and the defensive implications spelled out.
+  tags: [Log4j, CVE-2021-44228, PoC]
+  steps:
+    - [Study the issue, Review the vulnerability mechanics and affected behaviour.]
+    - [Build PoC material, Create technical material that demonstrates the concept.]
+    - [Observe the result, Record what the proof of concept shows and its limits.]
+    - [Write the research, Explain the issue clearly for a technical audience.]
+    - [Connect to defence, Describe the practical security implications.]
+
+- id: csrf-generator
+  title: CSRF PoC Generator
+  group: offensive
+  label: Independent utility
+  source: Personal project
+  featured: false
+  summary: A static helper that turns a captured HTTP request into a browser-ready CSRF proof-of-concept form.
+  tags: [HTML, Web testing, Tooling]
+  steps:
+    - [Start with a request, Use the captured method, URL and body as the input.]
+    - [Identify form fields, Separate parameters that browser form controls can represent.]
+    - [Build the PoC form, Generate a small HTML page with the target action and matching inputs.]
+    - [Inspect the output, Review the generated markup before using it in a test.]
+    - [Repeat the check, Reuse the form as a reproducible starting point for CSRF validation.]

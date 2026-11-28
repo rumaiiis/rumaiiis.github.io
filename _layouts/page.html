@@ -1,7 +1,9 @@
 ---
 layout: default
 ---
-
-<section class="page-content">
+<div class="wrap page{% if page.platform %} page--writeup prose{% endif %}">
+  {%- if page.platform == 'TryHackMe' -%}
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/writeups/' | relative_url }}">Writeups</a><span>/</span><a href="{{ '/writeups/tryhackme/' | relative_url }}">TryHackMe</a><span>/</span><span aria-current="page">{{ page.room_name | default: page.title | remove_first: '/' }}</span></nav>
+  {%- endif -%}
   {{ content }}
-</section>
+</div>

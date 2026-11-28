@@ -1,46 +1,19 @@
 ---
 layout: page
-title: /automation
+title: Automation
 permalink: /writeups/automation/
+description: Small Bash and Python helpers for recon and lab workflows.
 ---
-
-<section class="page-hero panel">
-  <p class="eyebrow">root@rumais:~# ls /opt/tooling</p>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/writeups/' | relative_url }}">Writeups</a><span>/</span><span aria-current="page">Automation</span></nav>
+<header class="page-hero">
+  <p class="eyebrow">$ ls ./scripts</p>
   <h1>Automation</h1>
-  <p>Small utility scripts and lab helpers built to reduce repetitive work, speed up recon, and support practical testing workflows.</p>
-</section>
+  <p class="lede">Small scripts I wrote to cut repetitive work in labs. My production tooling (log collectors, MISP automation, ATT&amp;CK remapping, rule sync) is summarised on the <a href="{{ '/projects/' | relative_url }}#detection-tooling">work page</a>.</p>
+</header>
 
-<section class="writeup-list">
-  <article class="panel writeup-card">
-    <span class="writeup-label">Bash</span>
-    <h2>Ping Sweep Helper</h2>
-    <p>Lightweight script for live-host discovery in small lab networks. Useful for quickly establishing active targets before deeper port or service enumeration.</p>
-    <p class="writeup-meta">Source: PEH/bash-scripting/ping-sweep.sh</p>
-  </article>
-
-  <article class="panel writeup-card">
-    <span class="writeup-label">Python</span>
-    <h2>Port Scanner</h2>
-    <p>Small custom scanner used as a Python practice project. It demonstrates basic socket handling, target iteration, and workflow-oriented scripting rather than production-grade scanning.</p>
-    <p class="writeup-meta">Source: PEH/python/port-scanner/dakota-scan.py</p>
-  </article>
-
-  <article class="panel writeup-card">
-    <span class="writeup-label">Bash</span>
-    <h2>Subdomain Enumeration Helpers</h2>
-    <p>Utility scripts used to automate wordlist-driven recon and repetitive enumeration tasks during web labs.</p>
-    <p class="writeup-meta">Source: PEH/web-app/sub-domain-enum</p>
-  </article>
-
-  <article class="panel writeup-card">
-    <span class="writeup-label">Python</span>
-    <h2>Packet Whisper Tooling Review</h2>
-    <p>Data exfiltration lab material reviewed as part of PTS notes. Included here as evidence of comfort working with Python-based proof-of-concept security tooling and reading unfamiliar project code.</p>
-    <p class="writeup-meta">Source: ine-PTS/Data-Exfiltration/PacketWhisper</p>
-  </article>
-</section>
-
-<section class="panel">
-  <h2>Why These Scripts Matter</h2>
-  <p>These scripts are not meant to replace standard tools. They show practical scripting ability, workflow automation, and the habit of building small helpers when a task becomes repetitive.</p>
-</section>
+<div class="coll-grid">
+  <article class="card coll"><span class="chip">Bash</span><h3>Ping sweep helper</h3><p>Fast live-host discovery for small lab networks before deeper port and service enumeration.</p><p class="mono muted small">PEH/bash-scripting/ping-sweep.sh</p></article>
+  <article class="card coll"><span class="chip">Python</span><h3>Port scanner</h3><p>A small socket-based scanner written as Python practice: target iteration, connection handling and readable output.</p><p class="mono muted small">PEH/python/port-scanner</p></article>
+  <article class="card coll"><span class="chip">Bash</span><h3>Subdomain enumeration</h3><p>Wrappers for wordlist-driven recon and repetitive enumeration in web labs.</p><p class="mono muted small">PEH/web-app/sub-domain-enum</p></article>
+  <article class="card coll"><span class="chip">Python</span><h3>PacketWhisper review</h3><p>A review of a DNS data-exfiltration PoC from the PTS course. Good practice in reading unfamiliar security tooling.</p><p class="mono muted small">ine-PTS/Data-Exfiltration</p></article>
+</div>

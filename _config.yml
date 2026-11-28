@@ -2,7 +2,7 @@
 #google_analytics: UA-NNNNNNNN-N
 
 title: 'Rumais'
-description: "Cyber threat detection engineering, purple-team validation, and security research."
+description: "Cyber Threat Detection Engineer & Incident Responder: detection engineering, IR/DFIR, SIEM engineering and purple teaming."
 baseurl: ""
 url: "https://rumaiiis.github.io"
 
@@ -19,7 +19,7 @@ header_pages:
 
 
 
-style: hacker 
+
 
 
 plugins:

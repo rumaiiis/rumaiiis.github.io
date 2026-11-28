@@ -1,0 +1,12 @@
+{%- assign cats = "linux-privesc,web-apps,recon-fundamentals,windows-ad,challenge-labs,seasonal-events" | split: "," -%}
+<div class="tracks">
+  {%- for c in cats -%}
+  {%- assign items = site.data.tryhackme_rooms | where: "category", c -%}
+  {%- assign first = items | first -%}
+  <a class="track" href="{{ '/writeups/tryhackme/' | relative_url }}#{{ c }}">
+    <strong>{{ items.size }}</strong>
+    <span class="track__name">{{ first.category_title }}</span>
+    <span class="track__desc">{{ first.category_description }}</span>
+  </a>
+  {%- endfor -%}
+</div>
