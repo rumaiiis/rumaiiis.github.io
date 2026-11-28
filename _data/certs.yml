@@ -12,6 +12,12 @@
   year: Nov 2022
   logo: /assets/images/providers/ec-council.png
 
+- name: Licensed Penetration Tester (Master)
+  code: LPT (Master)
+  issuer: EC-Council
+  year: Nov 2022
+  logo: /assets/images/providers/ec-council.png
+
 - name: Certified Ethical Hacker
   code: CEH v11
   issuer: EC-Council

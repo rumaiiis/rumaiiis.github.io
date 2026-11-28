@@ -25,7 +25,7 @@ description: About Rumais, Cyber Threat Detection Engineer and Incident Responde
     <dl>
       <div><dt>Role</dt><dd>Detection Engineer &amp; Incident Responder</dd></div>
       <div><dt>Focus</dt><dd>Detection engineering · IR / DFIR · SIEM · purple team</dd></div>
-      <div><dt>Certified</dt><dd>GCFA · CPENT · CEH</dd></div>
+      <div><dt>Certified</dt><dd>GCFA · CPENT · LPT (Master) · CEH</dd></div>
       <div><dt>GitHub</dt><dd><a href="https://github.com/rumaiiis" target="_blank" rel="noopener noreferrer">rumaiiis</a></dd></div>
       <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/rumais-pp/" target="_blank" rel="noopener noreferrer">rumais-pp</a></dd></div>
       <div><dt>TryHackMe</dt><dd><a href="https://tryhackme.com/p/rumais" target="_blank" rel="noopener noreferrer">rumais</a></dd></div>

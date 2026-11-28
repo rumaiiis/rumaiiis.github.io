@@ -262,7 +262,7 @@ kbd { font: 400 12px var(--mono); padding: 0 5px; border: 1px solid var(--line-2
 
 /* Cert list (home) as ls -l */
 .cert-list { list-style: none; padding: 0; margin: 0 0 18px; }
-.cert-list li { display: grid; grid-template-columns: 90px 1fr auto; gap: 12px; padding: 4px 0; font-size: 14px; border-bottom: 1px dashed var(--line); }
+.cert-list li { display: grid; grid-template-columns: 120px 1fr auto; gap: 12px; padding: 4px 0; font-size: 14px; border-bottom: 1px dashed var(--line); }
 .cert-list__code { color: var(--green); font-weight: 700; }
 .cert-list__yr { color: var(--dim); font-size: 12px; }
 
@@ -485,7 +485,7 @@ a.coll:hover { border-color: var(--green); }
   .footer__inner { grid-template-columns: 1fr; }
   .footer__links { justify-content: flex-start; }
   .link-card { grid-template-columns: 90px 1fr auto; }
-  .cert-list li { grid-template-columns: 80px 1fr; }
+  .cert-list li { grid-template-columns: 110px 1fr; }
   .cert-list__yr { display: none; }
   .kbd-btn span { display: none; }
   .brand { font-size: 14px; }
