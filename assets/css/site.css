@@ -115,12 +115,13 @@ kbd { font: 400 12px var(--mono); padding: 0 5px; border: 1px solid var(--line-2
 
 /* Hero */
 .hero { padding: 40px 0 48px; }
+.hero__grid > * { min-width: 0; }
 .hero__grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 24px; align-items: stretch; }
 .prompt { margin: 0 0 6px; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .prompt .t-green { font-weight: 700; }
 .prompt .cmd { color: #e6f5e6; }
 .boot { font-size: 12px; margin-bottom: 14px; }
-.ascii { margin: 0 0 18px; font: 700 clamp(9px, 1.55vw, 17px)/1.15 var(--mono); color: var(--green); text-shadow: var(--glow); overflow: hidden; }
+.ascii { margin: 4px 0 20px; font: 400 clamp(7px, 2.2vw, 15px)/1 var(--mono); color: var(--green); text-shadow: var(--glow); overflow: hidden; letter-spacing: 0; }
 .hero h1 { font-size: clamp(19px, 2.2vw, 26px); color: var(--green); text-shadow: var(--glow); margin: 0 0 18px; line-height: 1.35; }
 .lede { color: var(--text); max-width: 64ch; }
 .hero .lede { margin-bottom: 18px; }

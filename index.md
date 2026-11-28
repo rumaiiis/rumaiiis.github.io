@@ -13,12 +13,13 @@ description: Detection engineering, incident response and DFIR, SIEM engineering
       <div class="term__bar"><span>~/ — bash — 80×24</span><span class="t-dim">tty1</span></div>
       <div class="term__body">
         <p class="boot t-dim">Last login: <span data-now>Sun Nov 29 09:41:07</span> on tty1</p>
-        <p class="prompt"><span class="t-green">rumais@soc</span>:<span class="t-cyan">~</span>$ <span class="cmd">figlet rumais</span></p>
-<pre class="ascii" aria-hidden="true"> ____  _   _ __  __    _    ___ ____
-|  _ \| | | |  \/  |  / \  |_ _/ ___|
-| |_) | | | | |\/| | / _ \  | |\___ \
-|  _ &lt;| |_| | |  | |/ ___ \ | | ___) |
-|_| \_\\___/|_|  |_/_/   \_\___|____/</pre>
+        <p class="prompt"><span class="t-green">rumais@soc</span>:<span class="t-cyan">~</span>$ <span class="cmd">figlet -f "ANSI Shadow" rumais</span></p>
+<pre class="ascii" aria-hidden="true">██████╗ ██╗   ██╗███╗   ███╗ █████╗ ██╗███████╗
+██╔══██╗██║   ██║████╗ ████║██╔══██╗██║██╔════╝
+██████╔╝██║   ██║██╔████╔██║███████║██║███████╗
+██╔══██╗██║   ██║██║╚██╔╝██║██╔══██║██║╚════██║
+██║  ██║╚██████╔╝██║ ╚═╝ ██║██║  ██║██║███████║
+╚═╝  ╚═╝ ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝╚══════╝</pre>
         <p class="prompt"><span class="t-green">rumais@soc</span>:<span class="t-cyan">~</span>$ <span class="cmd">whoami --role</span></p>
         <h1><span class="sr-only">Rumais, </span>Cyber Threat Detection Engineer <span class="t-dim">&amp;</span> Incident Responder</h1>
         <p class="prompt"><span class="t-green">rumais@soc</span>:<span class="t-cyan">~</span>$ <span class="cmd">cat about.txt</span></p>
