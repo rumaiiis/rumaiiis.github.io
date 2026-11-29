@@ -23,5 +23,7 @@ header_pages:
 
 
 
+future: true
+
 plugins:
   - jekyll-seo-tag

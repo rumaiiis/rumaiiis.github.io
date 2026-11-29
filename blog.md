@@ -8,7 +8,7 @@ description: Technical posts on detection engineering, DFIR, SOC operations, and
 <header class="page-hero">
   <p class="eyebrow">$ ls ./blog  # {{ blog_posts.size }} posts</p>
   <h1>Blog</h1>
-  <p class="lede">Technical writing on detection engineering, incident response, security operations, and the tools I build. No fluff, no marketing -- just methods and evidence.</p>
+  <p class="lede">Technical writing on detection engineering, incident response, security operations, and the tools I build. No fluff, no marketing. Just methods and evidence.</p>
 </header>
 
 <section class="section section--tight">
