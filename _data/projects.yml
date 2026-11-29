@@ -433,3 +433,19 @@
     - [Add branching, Support conditional steps and on-success/on-failure routing.]
     - [Dry-run first, Test playbooks without executing real actions to verify logic.]
     - [Log and report, Capture step-by-step execution with timing in an HTML audit report.]
+
+- id: security-toolkit-demo
+  title: Security Toolkit Demo
+  group: tooling
+  label: Integration
+  source: Open source
+  repo: security-toolkit-demo
+  featured: false
+  summary: Integration demos showing security tools working together in incident workflows. Phishing-to-intel, EVTX-to-Sentinel, and full incident response pipelines with STIX 2.1 and ATT&CK output.
+  tags: [Integration, Pipeline, STIX, ATT&CK, Demo]
+  steps:
+    - [Phishing to intel, Extract IOCs from phishing email and enrich against threat feeds.]
+    - [EVTX to Sentinel, Parse event logs and map detections to ATT&CK coverage gaps.]
+    - [Full IR pipeline, Chain six tools through phishing analysis to SOC metrics recording.]
+    - [Export artifacts, Output STIX 2.1 bundles and ATT&CK Navigator layers.]
+    - [Demonstrate integration, Show how standalone tools compose into real incident workflows.]
