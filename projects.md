@@ -18,6 +18,7 @@ description: Detection engineering, SIEM engineering, purple teaming and securit
   <button type="button" class="filter" data-filter="validation" aria-pressed="false">Validation <span>{{ P | where: "group", "validation" | size }}</span></button>
   <button type="button" class="filter" data-filter="operations" aria-pressed="false">Operations <span>{{ P | where: "group", "operations" | size }}</span></button>
   <button type="button" class="filter" data-filter="offensive" aria-pressed="false">Offensive &amp; research <span>{{ P | where: "group", "offensive" | size }}</span></button>
+  <button type="button" class="filter" data-filter="tooling" aria-pressed="false">Open-source tools <span>{{ P | where: "group", "tooling" | size }}</span></button>
 </div>
 
 <div class="work-grid work-grid--full" data-filter-grid>

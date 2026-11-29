@@ -4,6 +4,7 @@
   <h3>{{ p.title }}</h3>
   <p>{{ p.summary }}</p>
   <ul class="tags" aria-label="Tools">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+  {%- if p.repo -%}<a class="link-arrow work-card__repo" href="https://github.com/rumaiiis/{{ p.repo }}">View on GitHub <span aria-hidden="true">→</span></a>{%- endif -%}
   {%- if include.full -%}
   <details class="steps">
     <summary>How I approach it <span aria-hidden="true">+</span></summary>

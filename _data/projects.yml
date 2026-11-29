@@ -223,3 +223,213 @@
     - [Build the PoC form, Generate a small HTML page with the target action and matching inputs.]
     - [Inspect the output, Review the generated markup before using it in a test.]
     - [Repeat the check, Reuse the form as a reproducible starting point for CSRF validation.]
+
+# Open-source defensive security tools
+
+- id: sentinel-defender-lab
+  title: Sentinel & Defender Detection Lab
+  group: tooling
+  label: Detection lab
+  source: Open source
+  repo: sentinel-defender-lab
+  featured: true
+  summary: Reproducible Microsoft Sentinel and Defender XDR detection lab deployed as code. Bicep IaC, 15 KQL analytics rules, hunting queries, workbooks, playbooks, and Atomic Red Team test cards.
+  tags: [Bicep, KQL, Sentinel, Defender XDR, ATT&CK]
+  steps:
+    - [Design the lab, Plan a Sentinel workspace with realistic data connectors and log sources.]
+    - [Write Bicep IaC, Define every resource as code so the lab is repeatable and version-controlled.]
+    - [Build 15 analytics rules, Write KQL detections across seven ATT&CK tactics with entity mapping.]
+    - [Add test cards, Pair each rule with an Atomic Red Team test to prove it fires.]
+    - [Document and share, Publish with workbooks and playbooks so others can deploy and extend it.]
+
+- id: detection-as-code
+  title: Detection-as-Code Pipeline
+  group: tooling
+  label: CI/CD
+  source: Open source
+  repo: detection-as-code
+  featured: true
+  summary: CI/CD pipeline treating Sigma detections like software. 20 rules, pytest validation harness, pySigma multi-SIEM conversion to Splunk, Elastic and Sentinel, with GitHub Actions.
+  tags: [Sigma, pySigma, GitHub Actions, CI/CD, Python]
+  steps:
+    - [Structure the rules, Organise 20 Sigma rules by ATT&CK tactic with consistent metadata.]
+    - [Build the test harness, Write pytest tests that validate every rule parses and converts cleanly.]
+    - [Set up pySigma backends, Configure conversion to Splunk SPL, Elasticsearch DSL and Sentinel KQL.]
+    - [Wire GitHub Actions, Automate validation and conversion on every push and pull request.]
+    - [Ship and iterate, Merge only when CI passes, keeping the rule set production-grade.]
+
+- id: ai-agent-detection-pack
+  title: AI Agent Detection Pack
+  group: tooling
+  label: Emerging threats
+  source: Open source
+  repo: ai-agent-detection-pack
+  featured: true
+  summary: Behaviour-based detections for LLM-driven offensive security agent frameworks. 10 Sigma rules, 5 correlation rules, 9 KQL queries, threat model, and analysis tooling.
+  tags: [Sigma, KQL, AI agents, Threat modelling, ATT&CK]
+  steps:
+    - [Research frameworks, Study PentAGI, HexStrike and Strix source code for artefacts and behaviour.]
+    - [Model the threat, Map agent behaviour to ATT&CK and document detection hypotheses.]
+    - [Write behavioural rules, Build Sigma rules for timing, process trees and framework indicators.]
+    - [Add correlation rules, Create event-count correlations for burst activity patterns.]
+    - [Validate with synthetic data, Test all rules against generated process-creation logs.]
+
+- id: evtx-triage
+  title: EVTX Triage Tool
+  group: tooling
+  label: DFIR
+  source: Open source
+  repo: evtx-triage
+  featured: true
+  summary: DFIR command-line tool for fast incident response triage of Windows event logs. Normalised UTC timeline, 8 built-in detections, Sigma rule matching, and HTML incident reports.
+  tags: [DFIR, EVTX, Sigma, Python, ATT&CK]
+  steps:
+    - [Parse event logs, Load .evtx files and normalise events into a common UTC schema.]
+    - [Run built-in detections, Check for brute force, LSASS access, encoded PowerShell and six more patterns.]
+    - [Match Sigma rules, Evaluate a lightweight Sigma matcher against normalised events.]
+    - [Build the timeline, Merge all events into a super-timeline CSV with finding overlays.]
+    - [Generate the report, Produce a dark-themed HTML incident report ranked by severity.]
+
+- id: phish-analyzer
+  title: Phish Analyzer
+  group: tooling
+  label: Email security
+  source: Open source
+  repo: phish-analyzer
+  featured: true
+  summary: SOC triage tool for suspicious emails. Header analysis, URL unwrapping (Safe Links, Proofpoint, Mimecast), attachment inspection, risk scoring, and IOC extraction in STIX 2.1.
+  tags: [Phishing, SOC, STIX, Email, Python]
+  steps:
+    - [Parse the email, Extract headers, body, URLs and attachments from .eml or .msg files.]
+    - [Analyse headers, Check SPF, DKIM, DMARC, spoofing and lookalike domains.]
+    - [Unwrap and inspect, Defang URLs, unwrap Safe Links and Proofpoint, check attachment types.]
+    - [Score the risk, Assign a 0-100 risk score mapped to T1566.001 and T1566.002.]
+    - [Export IOCs, Output indicators in CSV and STIX 2.1 with optional enrichment.]
+
+- id: entra-posture-audit
+  title: Entra ID Posture Audit
+  group: tooling
+  label: Identity security
+  source: Open source
+  repo: entra-posture-audit
+  featured: false
+  summary: Read-only Microsoft Entra ID security audit. MFA coverage, Conditional Access gaps, privileged roles, app permissions, guest access. Mapped to CIS, ISO 27001 and NIST CSF 2.0.
+  tags: [Entra ID, Microsoft 365, Compliance, Graph API, Python]
+  steps:
+    - [Authenticate read-only, Connect via device-code or certificate with least-privilege scopes.]
+    - [Run seven check categories, Audit MFA, CA policies, admin roles, apps, guests, passwords and consent.]
+    - [Map to frameworks, Link each finding to CIS M365 Benchmark, ISO 27001 and NIST CSF 2.0.]
+    - [Generate reports, Output HTML and JSON reports with severity, evidence and remediation.]
+    - [Demo without Azure, Run mock mode with synthetic tenant data for testing and presentation.]
+
+- id: sentinel-coverage-dashboard
+  title: Sentinel Coverage Dashboard
+  group: tooling
+  label: Detection health
+  source: Open source
+  repo: sentinel-coverage-dashboard
+  featured: false
+  summary: Detection engineering health tool for Microsoft Sentinel. ATT&CK coverage mapping, gap analysis for ransomware and phishing, rule quality checks, and Navigator layer export.
+  tags: [Sentinel, ATT&CK, Navigator, Gap analysis, Python]
+  steps:
+    - [Load analytics rules, Parse Sentinel YAML or ARM templates into a normalised model.]
+    - [Map to ATT&CK, Build a coverage matrix and tactic heatmap from rule metadata.]
+    - [Find the gaps, Compare coverage against ransomware, phishing and identity priority lists.]
+    - [Check rule quality, Flag missing entity mappings, broad queries and disabled rules.]
+    - [Export the dashboard, Generate HTML dashboard, Markdown report and Navigator layer JSON.]
+
+- id: threat-intel-aggregator
+  title: Threat Intel Aggregator
+  group: tooling
+  label: Threat intelligence
+  source: Open source
+  repo: threat-intel-aggregator
+  featured: false
+  summary: Aggregate IOCs from free feeds (URLhaus, ThreatFox, Feodo, OTX). SQLite cache, deduplication, feed overlap analysis, and export as STIX 2.1 or Sentinel TI format.
+  tags: [Threat intel, STIX, IOC, SQLite, Python]
+  steps:
+    - [Fetch from feeds, Pull indicators from URLhaus, ThreatFox, Feodo Tracker and OTX.]
+    - [Deduplicate and cache, Normalise, merge duplicates and store in SQLite with freshness tracking.]
+    - [Analyse overlap, Compare feeds to find shared and unique indicators across sources.]
+    - [Enrich optionally, Add VirusTotal and AbuseIPDB context when API keys are configured.]
+    - [Export for defence, Output STIX 2.1 bundles, Sentinel TI CSV or plain CSV for integration.]
+
+- id: yara-forge
+  title: YARA Forge
+  group: tooling
+  label: Malware analysis
+  source: Open source
+  repo: yara-forge
+  featured: false
+  summary: YARA rule development workbench. Syntax validation, auto-generation from samples, string analysis, quality scoring, and file scanning.
+  tags: [YARA, Malware, Reverse engineering, Python, DFIR]
+  steps:
+    - [Extract strings, Pull ASCII, wide and hex strings from binaries with suspicion scoring.]
+    - [Generate rules, Auto-create YARA rules from sample files using extracted indicators.]
+    - [Validate syntax, Check rules for structural errors with or without yara-python installed.]
+    - [Score quality, Rate rules 0-100 on meta completeness, condition logic and performance.]
+    - [Scan and report, Match rules against target files and generate HTML results.]
+
+- id: soc-metrics-tracker
+  title: SOC Metrics Tracker
+  group: tooling
+  label: SOC management
+  source: Open source
+  repo: soc-metrics-tracker
+  featured: false
+  summary: SOC performance dashboard. MTTD, MTTR, false positive rates, analyst workload, alert-to-incident ratios. Trend charts and HTML reports for SOC leadership.
+  tags: [SOC, Metrics, Dashboard, MTTD, MTTR]
+  steps:
+    - [Ingest alert data, Load alert and incident records from CSV or mock data.]
+    - [Compute KPIs, Calculate MTTD, MTTR, false positive rate and alert-to-incident ratio.]
+    - [Track analyst workload, Measure distribution of alerts and incidents across the team.]
+    - [Build trend charts, Generate time-series views of key metrics for leadership reporting.]
+    - [Export the dashboard, Produce a static HTML dashboard and Markdown summary.]
+
+- id: cloud-audit-toolkit
+  title: Cloud Audit Toolkit (AWS)
+  group: tooling
+  label: Cloud security
+  source: Open source
+  repo: cloud-audit-toolkit
+  featured: false
+  summary: Read-only AWS security audit. IAM policy analysis, public S3 buckets, security group review, CloudTrail coverage. CIS AWS Benchmark mapping with mock mode.
+  tags: [AWS, IAM, S3, CIS Benchmark, Python]
+  steps:
+    - [Authenticate read-only, Connect via boto3 with least-privilege IAM permissions.]
+    - [Audit IAM, Check for overly permissive policies, unused credentials and root account MFA.]
+    - [Check storage, Find public S3 buckets, missing encryption and logging gaps.]
+    - [Review networking, Flag security groups with unrestricted inbound access.]
+    - [Map to CIS, Link each finding to CIS AWS Foundations Benchmark and generate reports.]
+
+- id: network-pcap-analyzer
+  title: Network PCAP Analyzer
+  group: tooling
+  label: Network forensics
+  source: Open source
+  repo: network-pcap-analyzer
+  featured: false
+  summary: Parse PCAPs for DNS queries, HTTP requests, TLS SNI, beaconing detection and data exfiltration heuristics. Timeline output with IOC extraction.
+  tags: [PCAP, Scapy, Network, DNS, Forensics]
+  steps:
+    - [Parse packets, Load PCAP files and extract protocol-level metadata with scapy.]
+    - [Extract indicators, Pull DNS queries, HTTP hosts, TLS SNI and unique IPs.]
+    - [Detect beaconing, Identify regular-interval callbacks using timing analysis.]
+    - [Flag exfiltration, Apply heuristics for unusual upload volumes and DNS tunnelling.]
+    - [Export timeline, Generate a chronological event log with extracted IOCs.]
+
+- id: ir-playbook-runner
+  title: IR Playbook Runner
+  group: tooling
+  label: SOAR
+  source: Open source
+  repo: ir-playbook-runner
+  featured: true
+  summary: Lightweight SOAR for incident response. YAML playbooks with conditional branching, 7 action types (shell, HTTP, Slack, email, IOC blocking, enrichment, collection), dry-run mode and audit logging.
+  tags: [SOAR, Automation, Incident response, YAML, Python]
+  steps:
+    - [Define playbooks, Write incident response workflows as structured YAML with variables.]
+    - [Build action handlers, Implement shell, HTTP, notification, IOC, collection and enrichment actions.]
+    - [Add branching, Support conditional steps and on-success/on-failure routing.]
+    - [Dry-run first, Test playbooks without executing real actions to verify logic.]
+    - [Log and report, Capture step-by-step execution with timing in an HTML audit report.]
