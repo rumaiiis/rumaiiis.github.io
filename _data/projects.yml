@@ -425,7 +425,7 @@
   source: Open source
   repo: ir-playbook-runner
   featured: true
-  summary: Lightweight SOAR for incident response. YAML playbooks with conditional branching, 7 action types (shell, HTTP, Slack, email, IOC blocking, enrichment, collection), dry-run mode and audit logging.
+  summary: Lightweight SOAR for incident response. YAML playbooks with conditional branching, 13 action types (shell, HTTP, Slack/Teams/email, IOC blocking/lookup, VT/AbuseIPDB/URLhaus enrichment, collection), dry-run mode and audit logging.
   tags: [SOAR, Automation, Incident response, YAML, Python]
   steps:
     - [Define playbooks, Write incident response workflows as structured YAML with variables.]
