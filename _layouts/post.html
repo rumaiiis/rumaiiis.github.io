@@ -2,14 +2,27 @@
 layout: default
 ---
 {%- assign back = '/writeups/' -%}
-{%- if page.writeup_type == 'seasonal' -%}{%- assign back = '/writeups/advent-of-cyber/' -%}{%- endif -%}
+{%- assign back_label = 'writeups' -%}
+{%- if page.writeup_type == 'seasonal' -%}
+  {%- assign back = '/writeups/advent-of-cyber/' -%}
+  {%- assign back_label = page.series | default: 'writeups' -%}
+{%- elsif page.writeup_type == 'blog' -%}
+  {%- assign back = '/blog/' -%}
+  {%- assign back_label = 'blog' -%}
+{%- endif -%}
 <article class="wrap page page--writeup prose">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/writeups/' | relative_url }}">Writeups</a><span>/</span><a href="{{ back | relative_url }}">{{ page.series | default: 'Posts' }}</a></nav>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    {%- if page.writeup_type == 'blog' -%}
+      <a href="{{ '/blog/' | relative_url }}">Blog</a><span>/</span><a href="{{ back | relative_url }}">{{ page.series | default: 'Posts' }}</a>
+    {%- else -%}
+      <a href="{{ '/writeups/' | relative_url }}">Writeups</a><span>/</span><a href="{{ back | relative_url }}">{{ page.series | default: 'Posts' }}</a>
+    {%- endif -%}
+  </nav>
   <header class="page-hero">
     <p class="eyebrow">$ cat {{ page.series | default: page.platform | downcase | replace: " ", "-" }}/{{ page.event_day | downcase | replace: " ", "-" }}.md</p>
     <h1>{{ page.title }}</h1>
     {% if page.date %}<p class="muted">{{ page.date | date: "%-d %B %Y" }}</p>{% endif %}
   </header>
   {{ content }}
-  <p class="post-back"><a class="link-arrow" href="{{ back | relative_url }}">← Back to {{ page.series | default: 'writeups' }}</a></p>
+  <p class="post-back"><a class="link-arrow" href="{{ back | relative_url }}">← Back to {{ back_label }}</a></p>
 </article>
