@@ -449,3 +449,19 @@
     - [Full IR pipeline, Chain six tools through phishing analysis to SOC metrics recording.]
     - [Export artifacts, Output STIX 2.1 bundles and ATT&CK Navigator layers.]
     - [Demonstrate integration, Show how standalone tools compose into real incident workflows.]
+
+- id: attack-simulation-framework
+  title: Attack Simulation Framework
+  group: purple-team
+  label: Adversary Emulation
+  source: Open source
+  repo: attack-simulation-framework
+  featured: true
+  summary: Agent-based adversary emulation platform for purple team exercises. Executes MITRE ATT&CK technique sequences via campaign playbooks, scores detection coverage, and generates gap analysis reports with inline SVG charts.
+  tags: [Purple Team, ATT&CK, Adversary Emulation, Detection, Playbooks]
+  steps:
+    - [Deploy agent, Register lightweight Python agent on target host with server heartbeat.]
+    - [Load playbook, Select multi-phase attack chain (recon, credential access, lateral movement, persistence).]
+    - [Execute techniques, Run atomic tests per ATT&CK technique with configurable delays between phases.]
+    - [Score detections, Track success/blocked/error per technique and whether SIEM rules fired.]
+    - [Generate report, HTML report with campaign timeline, ATT&CK heatmap, and detection gap analysis.]
