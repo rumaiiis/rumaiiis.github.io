@@ -1,6 +1,6 @@
 ---
 title: "Container Security Scanning in CI/CD"
-date: 2026-12-10
+date: 2026-12-02
 layout: post
 platform: "Blog"
 writeup_type: "blog"

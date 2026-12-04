@@ -1,6 +1,6 @@
 ---
 title: "Measuring ATT&CK Coverage Gaps (and Actually Closing Them)"
-date: 2026-12-09
+date: 2026-12-03
 layout: post
 platform: "Blog"
 writeup_type: "blog"

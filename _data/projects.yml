@@ -465,3 +465,99 @@
     - [Execute techniques, Run atomic tests per ATT&CK technique with configurable delays between phases.]
     - [Score detections, Track success/blocked/error per technique and whether SIEM rules fired.]
     - [Generate report, HTML report with campaign timeline, ATT&CK heatmap, and detection gap analysis.]
+
+- id: sigma-rule-generator
+  title: Sigma Rule Generator
+  group: tooling
+  label: Detection Engineering
+  source: Open source
+  repo: sigma-rule-generator
+  featured: false
+  summary: Auto-generate Sigma detection rules from Windows event log samples. Template-based generation, MITRE ATT&CK enrichment, rule quality scoring, and batch processing mode.
+  tags: [Sigma, Detection, Automation, ATT&CK, Python]
+  steps:
+    - [Parse events, Load Windows event log samples and extract detection-relevant fields.]
+    - [Generate rule, Produce Sigma YAML from event templates with ATT&CK technique mapping.]
+    - [Score quality, Grade rules A-F on completeness, specificity, and ATT&CK coverage.]
+    - [Batch process, Generate rules from a directory of event samples in one pass.]
+    - [Export, Save rules with metadata and quality reports.]
+
+- id: honeypot-logger
+  title: Honeypot Logger
+  group: tooling
+  label: Deception
+  source: Open source
+  repo: honeypot-logger
+  featured: false
+  summary: Lightweight honeypot with SSH, HTTP, and SMB listeners. Attacker profiling, session tracking, credential analysis, IOC export as CSV and STIX 2.1, and dark-themed activity reports.
+  tags: [Honeypot, Deception, IOC, STIX, Threat Intel]
+  steps:
+    - [Deploy listeners, Start SSH, HTTP, and SMB honeypot services on configurable ports.]
+    - [Capture sessions, Log attacker commands, credentials, and connection metadata.]
+    - [Profile attackers, Cluster sessions by behavior patterns and fingerprint threat actors.]
+    - [Export IOCs, Output attacker IPs, credentials, and payloads as CSV and STIX 2.1.]
+    - [Generate report, HTML activity report with session timeline and attacker origin mapping.]
+
+- id: log-source-monitor
+  title: Log Source Monitor
+  group: tooling
+  label: SIEM Ops
+  source: Open source
+  repo: log-source-monitor
+  featured: false
+  summary: SIEM log source health monitoring. Volume anomaly detection (z-score), ingestion gap alerts, format drift detection, stale source flagging, SLA compliance tracking, and HTML health dashboard.
+  tags: [SIEM, Monitoring, Ops, Health Check, Alerting]
+  steps:
+    - [Collect metrics, Pull volume and timestamp data from configured log sources.]
+    - [Detect anomalies, Flag sources with unusual volume drops or ingestion gaps using z-score analysis.]
+    - [Check SLA, Grade each source on uptime, volume, and gap compliance.]
+    - [Alert, Notify via webhook when sources breach health thresholds.]
+    - [Generate dashboard, HTML health dashboard with per-source sparkline trends.]
+
+- id: attack-path-mapper
+  title: Attack Path Mapper
+  group: tooling
+  label: Identity Security
+  source: Open source
+  repo: attack-path-mapper
+  featured: false
+  summary: Map attack paths through Active Directory and cloud environments. Identity graph construction, BFS/DFS path finding, Kerberoast and delegation analysis, privilege escalation chain detection, risk scoring.
+  tags: [Active Directory, Attack Path, IAM, Identity, Purple Team]
+  steps:
+    - [Build graph, Construct identity graph from AD/cloud environment data.]
+    - [Find paths, BFS/DFS traversal to discover privilege escalation chains to critical assets.]
+    - [Score risk, Weight paths by technique difficulty, detection coverage, and hop count.]
+    - [Analyze delegations, Flag Kerberoastable accounts and unconstrained delegation.]
+    - [Generate report, HTML report with attack graph visualization and remediation priorities.]
+
+- id: malware-config-extractor
+  title: Malware Config Extractor
+  group: tooling
+  label: Malware Analysis
+  source: Open source
+  repo: malware-config-extractor
+  featured: false
+  summary: Extract C2 addresses, encryption keys, and config data from malware samples. PE analysis, XOR brute-force decoder, family-specific extractors for RATs, ransomware, botnets, and webshells. STIX and YARA export.
+  tags: [Malware, Reverse Engineering, C2, STIX, YARA]
+  steps:
+    - [Parse sample, Load PE file and extract sections, imports, strings, and metadata.]
+    - [Decode config, XOR brute-force and pattern-based extraction of embedded configurations.]
+    - [Classify family, Match against YARA signatures for known malware families.]
+    - [Map C2, Extract and graph C2 infrastructure as SVG network map.]
+    - [Export, Output extracted configs as JSON, STIX 2.1 indicators, and YARA rules.]
+
+- id: container-security-scanner
+  title: Container Security Scanner
+  group: tooling
+  label: Cloud Security
+  source: Open source
+  repo: container-security-scanner
+  featured: false
+  summary: Scan Dockerfiles and Kubernetes manifests for security misconfigurations. Privileged containers, root users, missing resource limits, dangerous capabilities. HTML and JSON reports with layer-by-layer analysis.
+  tags: [Docker, Kubernetes, Cloud, Security, Compliance]
+  steps:
+    - [Scan Dockerfile, Check for root user, privileged mode, missing healthcheck, pinned versions.]
+    - [Scan K8s manifests, Flag hostNetwork, hostPID, missing security contexts, dangerous capabilities.]
+    - [Analyze layers, Identify which image layer introduced each finding.]
+    - [Score severity, Rate findings by exploitability and blast radius.]
+    - [Generate report, HTML report with finding breakdown and remediation guidance.]

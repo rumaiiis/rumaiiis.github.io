@@ -1,6 +1,6 @@
 ---
 title: "Purple Team Attack Simulation with Playbooks"
-date: 2026-12-08
+date: 2026-12-04
 layout: post
 platform: "Blog"
 writeup_type: "blog"
