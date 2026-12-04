@@ -24,12 +24,6 @@
   year: Feb 2021
   logo: /assets/images/providers/ec-council.png
 
-- name: Practical Ethical Hacking
-  code: PEH
-  issuer: TCM Security
-  year: Course
-  logo: ""
-
 - name: Security Operations Analyst Associate
   code: SC-200
   issuer: Microsoft
@@ -47,9 +41,3 @@
   issuer: Microsoft
   year: 2022
   logo: /assets/images/providers/microsoft.ico
-
-- name: Network Security Expert Level 1
-  code: NSE 1
-  issuer: Fortinet
-  year: 2021
-  logo: /assets/images/providers/fortinet.ico
