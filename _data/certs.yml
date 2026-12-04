@@ -30,6 +30,12 @@
   year: Course
   logo: ""
 
+- name: Security Operations Analyst Associate
+  code: SC-200
+  issuer: Microsoft
+  year: Nov 2026
+  logo: /assets/images/providers/microsoft.ico
+
 - name: Security, Compliance & Identity Fundamentals
   code: SC-900
   issuer: Microsoft

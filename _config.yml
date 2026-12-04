@@ -25,5 +25,23 @@ header_pages:
 
 future: true
 
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-image.png
+
+author:
+  name: Rumais PP
+  url: https://rumaiiis.github.io
+
+social:
+  name: Rumais PP
+  links:
+    - https://github.com/rumaiiis
+    - https://www.linkedin.com/in/rumais-pp/
+
 plugins:
   - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-sitemap
