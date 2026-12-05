@@ -2,22 +2,23 @@
 layout: page
 title: Toolkit
 permalink: /toolkit/
-description: 21 open-source security tools covering detection engineering, threat intelligence, forensics, cloud security, SOC operations and purple teaming.
+description: 26 open-source security tools covering detection engineering, threat intelligence, forensics, cloud security, SOC operations, purple teaming, and emerging threat domains.
 ---
 <header class="page-hero">
-  <p class="eyebrow">$ find ./tools -type f -name "*.py" | wc -l  # 21 repositories</p>
+  <p class="eyebrow">$ find ./tools -type f -name "*.py" | wc -l  # 26 repositories</p>
   <h1>Security Toolkit</h1>
-  <p class="lede">Open-source tools I've built for detection engineering, threat intel, incident response, cloud security and adversary emulation. All MIT-licensed, tested, and Dockerized.</p>
+  <p class="lede">Open-source tools I've built for detection engineering, threat intel, incident response, cloud security, adversary emulation, and emerging security domains. All MIT-licensed, tested, and Dockerized.</p>
 </header>
 
 <div class="filters" role="toolbar" aria-label="Filter tools">
-  <button type="button" class="filter is-on" data-filter="all" aria-pressed="true">All <span>21</span></button>
-  <button type="button" class="filter" data-filter="tk-detection" aria-pressed="false">Detection <span>5</span></button>
+  <button type="button" class="filter is-on" data-filter="all" aria-pressed="true">All <span>26</span></button>
+  <button type="button" class="filter" data-filter="tk-detection" aria-pressed="false">Detection <span>6</span></button>
   <button type="button" class="filter" data-filter="tk-intel" aria-pressed="false">Threat Intel <span>4</span></button>
   <button type="button" class="filter" data-filter="tk-forensics" aria-pressed="false">Forensics & IR <span>3</span></button>
-  <button type="button" class="filter" data-filter="tk-cloud" aria-pressed="false">Cloud & Infra <span>4</span></button>
+  <button type="button" class="filter" data-filter="tk-cloud" aria-pressed="false">Cloud & Infra <span>5</span></button>
   <button type="button" class="filter" data-filter="tk-ops" aria-pressed="false">SOC Ops <span>2</span></button>
   <button type="button" class="filter" data-filter="tk-purple" aria-pressed="false">Purple Team <span>3</span></button>
+  <button type="button" class="filter" data-filter="tk-emerging" aria-pressed="false">Emerging <span>3</span></button>
 </div>
 
 <section class="section section--tight">
@@ -50,6 +51,11 @@ description: 21 open-source security tools covering detection engineering, threa
   <td><a href="https://github.com/rumaiiis/sentinel-defender-lab"><strong>sentinel-defender-lab</strong></a></td>
   <td>Bicep templates for deploying Sentinel + Defender lab environments with analytics rules and data connectors</td>
   <td><span class="mono">Bicep, Python</span></td>
+</tr>
+<tr>
+  <td><a href="https://github.com/rumaiiis/threat-hunting-workbench"><strong>threat-hunting-workbench</strong></a></td>
+  <td>Structured threat hunting management -- hypothesis tracking, evidence collection, KQL/SPL/Sigma query generation, hunt playbooks with ATT&CK mapping</td>
+  <td><span class="mono">Python, SQLite</span></td>
 </tr>
 </tbody>
 </table>
@@ -139,6 +145,11 @@ description: 21 open-source security tools covering detection engineering, threa
   <td>SIEM log source health monitoring -- volume anomalies, ingestion gaps, SLA compliance tracking</td>
   <td><span class="mono">Python</span></td>
 </tr>
+<tr>
+  <td><a href="https://github.com/rumaiiis/ad-security-auditor"><strong>ad-security-auditor</strong></a></td>
+  <td>Active Directory security auditor via LDAP -- 50+ checks for Kerberos, delegation, ACLs, AD CS, stale accounts. CIS Benchmark and ATT&CK mapping</td>
+  <td><span class="mono">Python, LDAP</span></td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -184,6 +195,32 @@ description: 21 open-source security tools covering detection engineering, threa
 <tr>
   <td><a href="https://github.com/rumaiiis/security-toolkit-demo"><strong>security-toolkit-demo</strong></a></td>
   <td>Integration demos chaining tools into full incident response, insider threat, and supply chain pipelines</td>
+  <td><span class="mono">Python</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="section section--tight">
+<header class="sec-head"><p class="sec-head__idx mono">$ cat emerging-threats.yml</p><h2>Emerging Threats</h2></header>
+<div class="toolkit-table" data-group="tk-emerging">
+<table>
+<thead><tr><th>Tool</th><th>What it does</th><th>Stack</th></tr></thead>
+<tbody>
+<tr>
+  <td><a href="https://github.com/rumaiiis/ransomware-readiness-assessor"><strong>ransomware-readiness-assessor</strong></a></td>
+  <td>Questionnaire-based ransomware readiness assessment -- 70 checks across 8 categories, NIST CSF and CIS Controls mapping, weighted scoring, HTML reports</td>
+  <td><span class="mono">Python</span></td>
+</tr>
+<tr>
+  <td><a href="https://github.com/rumaiiis/llm-security-scanner"><strong>llm-security-scanner</strong></a></td>
+  <td>Blue-team LLM/AI application security scanner -- 90+ tests for prompt injection, data leakage, PII exposure, jailbreak resistance, RAG poisoning. OWASP LLM Top 10 mapping</td>
+  <td><span class="mono">Python</span></td>
+</tr>
+<tr>
+  <td><a href="https://github.com/rumaiiis/supply-chain-analyzer"><strong>supply-chain-analyzer</strong></a></td>
+  <td>Dependency security scanner -- typosquatting detection, maintainer compromise signals, abandoned packages, vulnerability checks, license risk analysis</td>
   <td><span class="mono">Python</span></td>
 </tr>
 </tbody>
