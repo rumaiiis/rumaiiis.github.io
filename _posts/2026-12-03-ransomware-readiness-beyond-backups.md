@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Ransomware Readiness Goes Beyond Backups"
-date: 2026-12-08
+date: 2026-12-03
 categories: [security, risk-assessment]
 tags: [ransomware, nist-csf, cis-controls, incident-response, backup]
 ---

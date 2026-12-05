@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Supply Chain Security Beyond CVEs"
-date: 2026-12-10
+date: 2026-12-05
 categories: [security, supply-chain]
 tags: [supply-chain, typosquatting, dependencies, npm, pypi]
 ---

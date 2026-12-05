@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Testing LLM Applications for Security -- A Blue Team Perspective"
-date: 2026-12-09
+date: 2026-12-04
 categories: [security, ai-security]
 tags: [llm, prompt-injection, owasp, ai-security, blue-team]
 ---
