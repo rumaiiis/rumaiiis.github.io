@@ -561,3 +561,83 @@
     - [Analyze layers, Identify which image layer introduced each finding.]
     - [Score severity, Rate findings by exploitability and blast radius.]
     - [Generate report, HTML report with finding breakdown and remediation guidance.]
+
+- id: ransomware-readiness-assessor
+  title: Ransomware Readiness Assessor
+  group: tooling
+  label: Risk Assessment
+  source: Open source
+  repo: ransomware-readiness-assessor
+  featured: true
+  summary: Questionnaire-based ransomware readiness assessment tool. 70 checks across 8 categories (backup, network, endpoint, identity, IR, recovery, awareness, governance), weighted scoring, NIST CSF and CIS Controls mapping, HTML reports with SVG charts.
+  tags: [Ransomware, NIST CSF, CIS Controls, Risk Assessment, Python]
+  steps:
+    - [Run assessment, Answer 70 security posture questions across 8 weighted categories.]
+    - [Score readiness, Calculate weighted maturity score with per-category breakdown.]
+    - [Map frameworks, Link each check to NIST CSF functions and CIS Controls.]
+    - [Generate report, HTML report with gauge chart, radar chart, heatmap and remediation roadmap.]
+    - [Track progress, Re-assess periodically and compare scores over time.]
+
+- id: llm-security-scanner
+  title: LLM Security Scanner
+  group: tooling
+  label: AI Security
+  source: Open source
+  repo: llm-security-scanner
+  featured: true
+  summary: Blue-team security scanner for LLM-integrated applications. 90+ tests for prompt injection, data leakage, PII exposure, jailbreak resistance, tool-use security, RAG poisoning, and output validation. OWASP LLM Top 10 mapping.
+  tags: [LLM, AI Security, OWASP, Prompt Injection, Python]
+  steps:
+    - [Configure target, Point scanner at LLM endpoint or use demo mode with synthetic responses.]
+    - [Run test suite, Execute 90+ security tests across 7 categories against the target.]
+    - [Evaluate responses, Analyze LLM outputs for injection success, data leakage, and PII exposure.]
+    - [Map to OWASP, Link findings to OWASP LLM Top 10 risk categories.]
+    - [Generate report, HTML report with risk matrix, per-category breakdown, and remediation checklist.]
+
+- id: supply-chain-analyzer
+  title: Supply Chain Analyzer
+  group: tooling
+  label: Supply Chain Security
+  source: Open source
+  repo: supply-chain-analyzer
+  featured: true
+  summary: Dependency security scanner for Python and npm projects. Typosquatting detection (Levenshtein + keyboard proximity), maintainer compromise signals, abandoned package detection, vulnerability checks, and license risk analysis.
+  tags: [Supply Chain, Dependencies, Typosquatting, Security, Python]
+  steps:
+    - [Parse dependencies, Load requirements.txt, package.json, Pipfile, or Dockerfile.]
+    - [Check typosquatting, Compare package names against top 500 popular packages using edit distance.]
+    - [Analyze maintainers, Detect ownership changes, new maintainers, and suspicious patterns.]
+    - [Flag risks, Check for abandoned packages, known vulnerabilities, and license incompatibility.]
+    - [Generate report, HTML report with dependency risk matrix and prioritized findings.]
+
+- id: ad-security-auditor
+  title: AD Security Auditor
+  group: tooling
+  label: Identity Security
+  source: Open source
+  repo: ad-security-auditor
+  featured: true
+  summary: Active Directory security auditor via LDAP. 50+ checks across 10 categories -- Kerberos, delegation, passwords, privileges, stale objects, ACLs, trusts, GPOs, AD CS certificates (ESC1-ESC8), DNS. CIS AD Benchmark and ATT&CK mapping.
+  tags: [Active Directory, LDAP, Kerberos, CIS Benchmark, ATT&CK]
+  steps:
+    - [Connect to AD, Authenticate via LDAP(S) or use demo mode with synthetic AD data.]
+    - [Run 50+ checks, Audit Kerberos, delegation, password policy, privileges, ACLs, trusts, AD CS.]
+    - [Score findings, Rate each finding Critical/High/Medium/Low with risk score and letter grade.]
+    - [Map to frameworks, Link findings to CIS AD Benchmark and MITRE ATT&CK techniques.]
+    - [Generate report, HTML report with severity distribution, remediation guidance, and executive summary.]
+
+- id: threat-hunting-workbench
+  title: Threat Hunting Workbench
+  group: tooling
+  label: Threat Hunting
+  source: Open source
+  repo: threat-hunting-workbench
+  featured: true
+  summary: Structured threat hunting management tool. Hypothesis tracking, evidence collection, hunt playbooks with ATT&CK mapping, KQL/SPL/Sigma query generation, detection gap correlation, and hunt outcome reports.
+  tags: [Threat Hunting, ATT&CK, KQL, SPL, Sigma]
+  steps:
+    - [Create hypothesis, Define hunt hypothesis mapped to ATT&CK tactics and techniques.]
+    - [Generate queries, Produce KQL, SPL, or Sigma queries from 30+ pre-built templates.]
+    - [Collect evidence, Tag and timeline evidence artifacts linked to the active hunt.]
+    - [Execute playbook, Follow structured hunt playbooks with step-by-step guidance.]
+    - [Close and report, Record findings, generate HTML hunt report, and identify detection gaps.]
