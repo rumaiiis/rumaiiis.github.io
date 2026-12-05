@@ -2,22 +2,22 @@
 layout: page
 title: Toolkit
 permalink: /toolkit/
-description: 26 open-source security tools covering detection engineering, threat intelligence, forensics, cloud security, SOC operations, purple teaming, and emerging threat domains.
+description: 27 open-source security tools covering detection engineering, threat intelligence, forensics, cloud security, SOC operations, purple teaming, and emerging threat domains.
 ---
 <header class="page-hero">
-  <p class="eyebrow">$ find ./tools -type f -name "*.py" | wc -l  # 26 repositories</p>
+  <p class="eyebrow">$ find ./tools -type f -name "*.py" | wc -l  # 27 repositories</p>
   <h1>Security Toolkit</h1>
   <p class="lede">Open-source tools I've built for detection engineering, threat intel, incident response, cloud security, adversary emulation, and emerging security domains. All MIT-licensed, tested, and Dockerized.</p>
 </header>
 
 <div class="filters" role="toolbar" aria-label="Filter tools">
-  <button type="button" class="filter is-on" data-filter="all" aria-pressed="true">All <span>26</span></button>
+  <button type="button" class="filter is-on" data-filter="all" aria-pressed="true">All <span>27</span></button>
   <button type="button" class="filter" data-filter="tk-detection" aria-pressed="false">Detection <span>6</span></button>
   <button type="button" class="filter" data-filter="tk-intel" aria-pressed="false">Threat Intel <span>4</span></button>
   <button type="button" class="filter" data-filter="tk-forensics" aria-pressed="false">Forensics & IR <span>3</span></button>
   <button type="button" class="filter" data-filter="tk-cloud" aria-pressed="false">Cloud & Infra <span>5</span></button>
   <button type="button" class="filter" data-filter="tk-ops" aria-pressed="false">SOC Ops <span>2</span></button>
-  <button type="button" class="filter" data-filter="tk-purple" aria-pressed="false">Purple Team <span>3</span></button>
+  <button type="button" class="filter" data-filter="tk-purple" aria-pressed="false">Purple Team <span>4</span></button>
   <button type="button" class="filter" data-filter="tk-emerging" aria-pressed="false">Emerging <span>3</span></button>
 </div>
 
@@ -195,6 +195,11 @@ description: 26 open-source security tools covering detection engineering, threa
 <tr>
   <td><a href="https://github.com/rumaiiis/security-toolkit-demo"><strong>security-toolkit-demo</strong></a></td>
   <td>Integration demos chaining tools into full incident response, insider threat, and supply chain pipelines</td>
+  <td><span class="mono">Python</span></td>
+</tr>
+<tr>
+  <td><a href="https://github.com/rumaiiis/security-platform"><strong>security-platform</strong></a></td>
+  <td>Orchestration layer chaining 27 tools into automated workflows -- attack-to-detect, posture dashboards, incident pipelines</td>
   <td><span class="mono">Python</span></td>
 </tr>
 </tbody>
