@@ -641,3 +641,19 @@
     - [Collect evidence, Tag and timeline evidence artifacts linked to the active hunt.]
     - [Execute playbook, Follow structured hunt playbooks with step-by-step guidance.]
     - [Close and report, Record findings, generate HTML hunt report, and identify detection gaps.]
+
+- id: security-platform
+  title: Security Platform
+  group: tooling
+  label: Orchestration
+  source: Open source
+  repo: security-platform
+  featured: true
+  summary: Orchestration layer chaining 27 defensive security tools into automated end-to-end workflows. Attack-to-detect pipelines, posture dashboards, incident response chains, and threat hunt generation from coverage gaps.
+  tags: [Orchestration, Automation, Security Platform, ATT&CK, Python]
+  steps:
+    - [Select workflow, Choose from 5 built-in pipelines (attack-to-detect, hunt-from-gaps, full assessment, incident, posture).]
+    - [Run pipeline, Execute the workflow in demo or live mode with tool connectors.]
+    - [Chain results, Each stage feeds its output into the next tool in the pipeline.]
+    - [Aggregate findings, Collect findings from all domains into a unified risk view.]
+    - [Generate dashboard, HTML posture dashboard with domain scores, top findings, and execution timeline.]
