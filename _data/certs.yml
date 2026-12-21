@@ -6,6 +6,12 @@
   url: https://www.credly.com/badges/5a86a15e-c149-4314-ba23-e40ad9f26d44/linked_in?t=sr5uko
   featured: true
 
+- name: "Cyber Force Program: Incident Response Team Member"
+  code: DESC IR
+  issuer: Dubai Electronic Security Center
+  year: Dec 2026
+  logo: /assets/images/providers/desc.png
+
 - name: Certified Penetration Testing Professional
   code: CPENT
   issuer: EC-Council
