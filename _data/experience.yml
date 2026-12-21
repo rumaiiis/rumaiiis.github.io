@@ -9,6 +9,7 @@
     - Covered APT28, APT34, APT37, Sandworm, FIN7, ransomware families such as Medusa, BlackSuit, Ryuk and Lynx, npm supply-chain attacks, and offensive AI agent frameworks.
     - Built custom Wazuh decoders and rules for Darktrace, Dragos (OT), Cisco FTD/FMC, Citrix NetScaler, CyberArk, Thycotic, Zscaler, Kubernetes and more.
     - Handled incident response for clients: triage, scoping, containment advice and root-cause analysis, plus compromise assessments built on Windows forensic artefacts, event logs and malware triage.
+    - Certified by Dubai Electronic Security Center (DESC) as an Incident Response Team Member under the Cyber Force Program (Dec 2026).
     - Ran purple-team engagements with Atomic Red Team, VECTR and OpenAEV; one bank engagement found 11 attack test cases that existing controls missed.
     - Automated the boring parts in Python and Bash: API log collectors, MISP IOC ingestion, ATT&CK remapping and multi-client rule sync.
 

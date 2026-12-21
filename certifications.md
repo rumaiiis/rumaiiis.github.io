@@ -12,14 +12,14 @@ description: Certifications, skills, tooling and training.
 
 <div class="cert-grid">
   {%- for c in site.data.certs -%}
-  {%- if c.url -%}<a class="card cert{% if c.featured %} cert--featured{% endif %}" href="{{ c.url }}" target="_blank" rel="noopener noreferrer">{%- else -%}<div class="card cert">{%- endif -%}
+  {%- if c.url -%}<a class="card cert{% if c.featured %} cert--featured{% endif %}" href="{% if c.url contains '://' %}{{ c.url }}{% else %}{{ c.url | relative_url }}{% endif %}" target="_blank" rel="noopener noreferrer">{%- else -%}<div class="card cert">{%- endif -%}
     <div class="cert__top">
       {%- if c.logo != "" -%}<img src="{{ c.logo | relative_url }}" alt="" width="40" height="40">{%- else -%}<span class="cert__ph mono" aria-hidden="true">{{ c.code | slice: 0, 3 }}</span>{%- endif -%}
       <span class="mono cert__yr">{{ c.year }}</span>
     </div>
     <strong class="cert__code">{{ c.code }}</strong>
     <span class="cert__name">{{ c.name }}</span>
-    <span class="cert__issuer">{{ c.issuer }}{% if c.url %} · Verify on Credly ↗{% endif %}</span>
+    <span class="cert__issuer">{{ c.issuer }}{% if c.url %} · {{ c.link_text | default: "Verify on Credly" }} ↗{% endif %}</span>
   {%- if c.url -%}</a>{%- else -%}</div>{%- endif -%}
   {%- endfor -%}
 </div>

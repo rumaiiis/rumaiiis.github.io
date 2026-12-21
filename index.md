@@ -84,7 +84,7 @@ description: Detection engineering, incident response and DFIR, SIEM engineering
         <span class="cap__n mono">D</span>
         <h3>Incident response &amp; DFIR</h3>
         <p>Triage, scoping, containment advice and root-cause analysis. Compromise assessments, Windows artefacts and malware triage.</p>
-        <p class="cap__tools mono">GCFA · Event logs · Ghidra</p>
+        <p class="cap__tools mono">GCFA · DESC Cyber Force IR · Event logs · Ghidra</p>
       </article>
     </div>
   </div>

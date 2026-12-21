@@ -11,6 +11,8 @@
   issuer: Dubai Electronic Security Center
   year: Dec 2026
   logo: /assets/images/providers/desc.png
+  url: /certifications/desc-cyber-force/
+  link_text: View certificate
 
 - name: Certified Penetration Testing Professional
   code: CPENT

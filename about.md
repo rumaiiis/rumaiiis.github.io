@@ -14,7 +14,7 @@ description: About Rumais, Cyber Threat Detection Engineer and Incident Responde
   <div class="prose">
     <h2>How I work</h2>
     <p>Good detections start with how an attack really runs. When a new threat or CVE lands, I reproduce it in a lab, look at what it leaves in the logs, and write logic that catches the behaviour rather than one brittle indicator. Then I tune it until analysts trust it. Usually that takes days, not weeks.</p>
-    <p>When something does get through, I switch to incident response: scope it, advise on containment, rebuild the timeline from Windows artefacts and event logs, and find the root cause. GCFA training backs that work, and every incident leaves behind at least one new detection.</p>
+    <p>When something does get through, I switch to incident response: scope it, advise on containment, rebuild the timeline from Windows artefacts and event logs, and find the root cause. GCFA training backs that work, and in December 2026 Dubai Electronic Security Center (DESC) certified me as an Incident Response Team Member under its Cyber Force Program. Every incident leaves behind at least one new detection.</p>
     <p>I also like testing my own work. Purple-team engagements, EDR bypass proofs of concept and ransomware simulations show where coverage is thin, and those gaps become the next set of rules.</p>
     <p>Lately I've been focused on <strong>offensive AI agents</strong>: autonomous frameworks that chain real hacking tools together. They're a new kind of adversary, and detecting them is the next problem I want to keep working on.</p>
     <h2>Outside the day job</h2>
